@@ -18,8 +18,9 @@ Equalization mode parameter :
 
 	--mode -m
 
-	Mode of equalization. If set to one, both output images will fit the highest 
-	exposure. Any other value will align both image to the lowest exposure.
+	Mode of equalization. If the mode is set to one, both output images will fit 
+	the highest exposure. Any other value will align both image to the lowest 
+	exposure.
 
 ## Demonstration
 
