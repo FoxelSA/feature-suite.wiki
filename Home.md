@@ -4,7 +4,11 @@ The feature-suite provides tools in the context of automatic image matching. The
 
 ## Presentation
 
+The presentation of the feature-suite is made through the small software it provides. Each software is presented through a dedicated page that gives an overview of the task it solve, the detail of parameters and a small demonstration of its results.
 
+Presentation : image transformation
+
+[feature-image-equal](feature-image-equal)
 
 ## Dependencies and compilation
 
