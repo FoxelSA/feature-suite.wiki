@@ -38,7 +38,7 @@ the exported images _feature-image-equal_ using highest exposure alignment mode 
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-d.jpg?raw=true"height="256" width="256">
 </p>
 
-and becomes as follow when using lowest exposure mode : 
+and becomes as follow when using lowest exposure alignment mode : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-e.jpg?raw=true"height="256" width="256"> &nbsp;
