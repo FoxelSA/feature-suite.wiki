@@ -1,0 +1,17 @@
+## Overview
+
+## Presentation
+
+## Dependencies and compilation
+
+The feature-suite require the GNU g++ compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/norama-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
+
+To build the binaries using make, use the command : 
+
+	make clean && make all
+
+To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
