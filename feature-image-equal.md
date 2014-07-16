@@ -37,3 +37,10 @@ the exported images _feature-image-equal_ using highest exposure mode are given 
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-c.jpg?raw=true"height="256" width="256">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-d.jpg?raw=true"height="256" width="256">
 </p>
+
+and becomes as follow when using lowest exposure mode : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-e.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-f.jpg?raw=true"height="256" width="256">
+</p>
