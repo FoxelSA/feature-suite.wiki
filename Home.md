@@ -1,8 +1,10 @@
 ## Overview
 
-The feature-suite provides tools in the context of automatic images matching. The suite is separated is software that solve a specific part of the problem. It is designed so in order to peform research using each software as a brick of the overall solver.
+The feature-suite provides tools in the context of automatic image matching. The suite is separated into small softwares that solve a specific part of the problem. It is designed so in order to perform research using each software as a brick of the overall solver.
 
 ## Presentation
+
+
 
 ## Dependencies and compilation
 
