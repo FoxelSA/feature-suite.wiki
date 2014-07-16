@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-image-equal_ takes two image as input. According to parameters, its role is to fit both image exposition. It can align both image on the lowest exposure or the contrary. As output, both images are exported.
+The _feature-image-equal_ takes two images as input. According to parameters, its role is to fit both image exposition. It can align both image on the lowest exposure or the contrary. As output, both images are exported.
 
 ## Usage
 
