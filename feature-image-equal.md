@@ -44,3 +44,17 @@ and becomes as follow when using lowest exposure mode :
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-e.jpg?raw=true"height="256" width="256">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-f.jpg?raw=true"height="256" width="256">
 </p>
+
+One easily observe that highest exposure alignement mode can be severely dangerous in case of high exposure differencies between the two input images.
+
+## Compilation
+
+The software binary can be build using its specific makefile by simply typing in its base directory :
+
+	make clean && make all
+
+The binary is placed in the local bin directory and is not copied in the feature-suite main bin directory. To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
