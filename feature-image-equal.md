@@ -24,9 +24,16 @@ Equalization mode parameter :
 
 ## Demonstration
 
-Considering the two following grayscale images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera on a bike : 
+Considering the two following grayscale images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera on a bike that shows different exposures : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-a.jpg?raw=true"height="256" width="256">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-b.jpg?raw=true"height="256" width="256">
+</p>
+
+the exported images _feature-image-equal_ using highest exposure mode are given by the following images : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-c.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-d.jpg?raw=true"height="256" width="256">
 </p>
