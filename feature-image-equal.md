@@ -14,7 +14,7 @@ The _feature-image-equal_ software expect the following parameters. Starting wit
 
 	Path of the two output images. Output image a correspond to input image a.
 
-Equalization mode parameter : 
+Exposure alignement mode parameter : 
 
 	--mode -m
 
