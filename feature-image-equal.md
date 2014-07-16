@@ -24,3 +24,11 @@ Equalization mode parameter :
 
 ## Demonstration
 
+Considering the two following grayscale images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera on a bike : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-a.jpg?raw=true"height="256" width="256"> 
+</p>
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-b.jpg?raw=true"height="256" width="256"> 
+</p>
