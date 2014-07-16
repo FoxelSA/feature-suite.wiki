@@ -22,3 +22,4 @@ Equalization mode parameter :
 	exposure. Any other value will align both image to the lowest exposure.
 
 ## Demonstration
+
