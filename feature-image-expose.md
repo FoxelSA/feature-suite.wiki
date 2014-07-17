@@ -32,13 +32,13 @@ Considering the following rectilinear image extracted from a panorama taken usin
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-expose/rectilinear-1.jpg?raw=true"height="256" width="256">
 </p>
 
-exposure correction using respectively 128 and 96 as mean and standard deviation gives the following results : 
+exposure correction using respectively 192 and 96 as mean and standard deviation gives the following results : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-expose/exposure-1.jpg?raw=true"height="256" width="256">
 </p>
 
-Using 64 for both mean and standard deviation gives the following results : 
+Using 128 and 64 for respectively mean and standard deviation gives the following results : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-expose/exposure-2.jpg?raw=true"height="256" width="256">
