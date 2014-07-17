@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-key-SURF_ offers a front-end to the [OpenCV](opencv.org) SURF algorithm implementation. Given a input image, the software generates a list of keypoints. The list is exported.
+The _feature-key-SURF_ offers a front-end to the [OpenCV](opencv.org) SURF algorithm implementation. Given a input image, the software generates a list of keypoints. The list is then exported.
 
 ## Usage
 
