@@ -9,6 +9,7 @@ The presentation of the feature-suite is made through the small software it prov
 Presentation : image transformation
 
 [feature-image-equal](feature-image-equal)
+[feature-image-expose](feature-image-expose)
 
 ## Dependencies and compilation
 
