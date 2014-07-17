@@ -45,7 +45,7 @@ and becomes as follow when using lowest exposure alignment mode :
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-f.jpg?raw=true"height="256" width="256">
 </p>
 
-One easily observe that highest exposure alignement mode can be severely dangerous in case of high exposure differencies between the two input images.
+One easily observe that highest exposure alignement mode can be extremely dangerous in case of high exposure differencies between the two input images.
 
 ## Compilation
 
