@@ -24,7 +24,7 @@ Exposure alignement mode parameter :
 
 ## Demonstration
 
-Considering the two following grayscale images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera on a bike that shows different exposures : 
+Considering the two following grayscale images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Geneva that shows different exposures : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-a.jpg?raw=true"height="256" width="256"> &nbsp;
