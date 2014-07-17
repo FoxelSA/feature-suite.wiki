@@ -42,6 +42,20 @@ Considering the following image taken with an [Eyesis4Pi](http://www3.elphel.com
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SIFT/rectilinear-1.jpg?raw=true"height="256" width="256">
 </p>
 
+and the standard OpenCV SIFT parameters, the following keypoints are generated : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SIFT/keypoint-1.jpg?raw=true"height="256" width="256">
+</p>
+
+Changing the value of the _sigma_ gaussian parameters, less keypoint can be generated : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SIFT/keypoint-2.jpg?raw=true"height="256" width="256">
+</p>
+
+The two last image are generated using the [feature-key-view](feature-key-view) software.
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
