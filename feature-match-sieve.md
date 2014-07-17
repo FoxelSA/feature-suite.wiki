@@ -62,6 +62,7 @@ Considering the two rectilinear images extracted from panoramas taken with the [
 
 and assuming information on camera poses are unknown, the SIFT keypoint and Flann matcher are used to extract matches between the two images. 
 
+<p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/match-2.jpg?raw=true"height="256" width="256">
 </p>
