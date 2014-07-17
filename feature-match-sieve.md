@@ -42,7 +42,7 @@ Software switch for sieve selection :
 
 	Performs the same statistical filtering than --stat-disp, but considering normalized
 	disparity values. The normalization is simply achieve deviding each components by
-	the disparity norm.
+	the norm.
 
 ## Demonstration
 
