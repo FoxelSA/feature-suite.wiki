@@ -1,8 +1,8 @@
 ## Overview
 
-The _feature-key-SURF_ offers a front-end to the [OpenCV](opencv.org) SURF algorithm implementation. Given a input image, the software generates a list of keypoints. The list is then exported.
+The _feature-key-SURF_ offers a front-end to the [OpenCV](opencv.org) SURF algorithm implementation. Given a input image, the software generates a list of keypoints. The list is then exported in a keypoints file.
 
-The software expect grayscale images. When a color image is passed, the software use the OpenCV grayscale importation mode.
+Grayscale images are expected by the software. If color images are given as input, the OpenCV image reader convert it automatically into grayscale images.
 
 ## Usage
 
