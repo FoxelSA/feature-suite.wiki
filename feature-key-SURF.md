@@ -14,7 +14,7 @@ The _feature-key-SURF_ software expect the following parameters. Starting with t
 
 	Path of the output keypoints file.
 
-OpenCV SIFT implementation parameters : 
+OpenCV SURF implementation parameters : 
 
 	--extended -t (OpenCV : extended)
 	--upright -u (OpenCV : upright)
