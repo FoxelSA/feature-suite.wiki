@@ -2,6 +2,8 @@
 
 The _feature-key-SIFT_ software provides a front-end to the SIFT implementation offered by the [OpenCV](opencv.org) library. Taking an image as input, it generates a list of keypoints that are the exported in a output file.
 
+The software expect grayscale images. When a color image is passed, the software use the OpenCV grayscale importation mode.
+
 ## Usage
 
 The _feature-key-SIFT_ software expect the following parameters. Starting with the stream parameters : 
@@ -39,7 +41,7 @@ Considering the following image taken with an [Eyesis4Pi](http://www3.elphel.com
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SIFT/rectilinear-1.jpg?raw=true"height="256" width="256">
 </p>
 
-and the standard OpenCV SIFT parameters, the following keypoints are generated : 
+and the standard OpenCV SIFT parameters, the following keypoints are generated after grayscale conversion : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SIFT/keypoint-1.jpg?raw=true"height="256" width="256">
