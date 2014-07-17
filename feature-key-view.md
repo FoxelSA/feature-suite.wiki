@@ -1,0 +1,35 @@
+## Overview
+
+The _feature-key-view_ software is used to overimpose the generated keypoint and the image on which keypoints have been generated. It provides a simple way of analyzing algorithms results like SIFT and SURF.
+
+## Usage
+
+The _feature-key-view_ software expect the following parameters. Starting with the stream parameters : 
+
+	--input -i
+
+	Path of the input image.
+
+	--output -o
+
+	Path of the output output image.
+
+	--keyfile -k
+
+	Path of the keypoints file.
+
+## Demonstration
+
+Demonstration of the _feature-key-view_ results can be found on [feature-key-SIFT](feature-key-SIFT) and [feature-key-SURF](feature-key-SURF) pages.
+
+## Compilation
+
+The software binary can be build using its specific makefile by simply typing in its base directory :
+
+	make clean && make all
+
+The binary is placed in the local bin directory and is not copied in the feature-suite main bin directory. To generate the documentation, use the command : 
+
+	make documentation
+
+When documentation is generated, the previous one is preliminary removed.
