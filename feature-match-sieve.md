@@ -67,6 +67,13 @@ and assuming information on camera poses are unknown, the SIFT keypoint generato
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/match-2.jpg?raw=true"height="256" width="256">
 </p>
 
+Repeating the same operation and sieve using SURF instead of SIFT, the left image below shows the raw matches and the right one shows the matches that passed the successive sieves : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/match-3.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/match-4.jpg?raw=true"height="256" width="256">
+</p>
+
 One has to keep in mind that matches filtering without any information on camera poses is a difficult task. Usually, to obtain satisfying results, many sieve passes are necessary. Moreover, sieve parameters are usually function of images.
 
 The two last image are generated using the [feature-match-view](feature-match-view) software.
