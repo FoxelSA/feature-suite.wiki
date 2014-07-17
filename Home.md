@@ -26,7 +26,7 @@ Presentation : image matches
 [feature-match-SURF](feature-match-SURF) <br>
 [feature-match-view](feature-match-view)
 
-Because keypoints generator and matcher are separate softwares, ASCII file are use for communication between them. The following pages gives the file format standards : 
+Because keypoints generator and matcher are separate softwares, ASCII files are use for communication between them. The following pages gives the file format standards : 
 
 [Feature file standard](Feature file standard)
 
