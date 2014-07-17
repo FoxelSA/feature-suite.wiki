@@ -19,6 +19,10 @@ Presentation : image keypoints
 [feature-key-SURF](feature-key-SURF) <br>
 [feature-key-view](feature-key-view)
 
+Presentation : image matches
+
+[feature-match-sieve](feature-match-sieve)
+
 ## Dependencies and compilation
 
 The feature-suite require the GNU g++ compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/norama-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
