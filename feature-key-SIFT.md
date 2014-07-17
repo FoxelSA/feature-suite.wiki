@@ -47,7 +47,7 @@ and the standard OpenCV SIFT parameters, the following keypoints are generated a
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SIFT/keypoint-1.jpg?raw=true"height="256" width="256">
 </p>
 
-Changing the value of the _sigma_ gaussian parameter, the number of generated keypoint can be reduced : 
+Changing the value of the gaussian parameter, the number of generated keypoint can be reduced : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SIFT/keypoint-2.jpg?raw=true"height="256" width="256">
