@@ -24,7 +24,7 @@ If the weights are not in [0,1] with sum equal to one, capacity overflow are han
 
 ## Demonstration
 
-Considering the following image taken at Geneva using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) : 
+Considering the following image taken at Geneva using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/rectilinear-1.jpg?raw=true"height="256" width="256"> &nbsp;
