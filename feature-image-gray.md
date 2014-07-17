@@ -48,7 +48,7 @@ Setting to zero the weights of the red and blue channels gives the following ima
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-3.jpg?raw=true"height="256" width="256"> &nbsp;
 </p>
 
-The linear combination weights can have any value. This allow to go a bit further than simple grayscale conversion.
+The linear combination weights can have any value. This allow to go a bit further than simple grayscale conversion when the process is well understood.
 
 ## Compilation
 
