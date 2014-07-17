@@ -60,7 +60,7 @@ Considering the two rectilinear images extracted from panoramas taken with the [
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/rectilinear-2.jpg?raw=true"height="256" width="256">
 </p>
 
-and assuming information on camera poses are unknown, the SIFT keypoint and Flann matcher are used to extract matches between the two images.
+and assuming information on camera poses are unknown, the SIFT keypoint and Flann matcher are used to extract matches between the two images. The left image below shows the raw matches provided by the SIFT and Flann algorithms ([OpenCV implementation](opencv.org)). Using four passes of statistical disparity sieve (--stat-dist) with --strenght parameter at 0.5, the matches are filtered and are shown on the right image below :  
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
