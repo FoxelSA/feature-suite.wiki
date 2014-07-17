@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-image-expose_ software is dedicated to image exposure correction. The exposure correction is performed through global chromatic statistical quantities. The process simply fit the statistical quantities of the chromatic information according to parameters.
+The _feature-image-expose_ software is dedicated to image exposure correction. The exposure correction is performed through statistical quantities of pixel components. The process simply fit the statistical quantities of the chromatic information according to parameters.
 
 ## Usage
 
