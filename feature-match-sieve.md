@@ -20,7 +20,7 @@ Sieve parameters :
 
 	--strenght -s, --minimum -m, --maximum -a
 
-	Sieve parameters. See below their usage.
+	Sieve parameters. See below for their usage.
 
 Software switch for sieve selection : 
 
