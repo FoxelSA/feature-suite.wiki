@@ -38,6 +38,14 @@ exposure correction using respectively 128 and 96 as mean and standard deviation
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-expose/exposure-1.jpg?raw=true"height="256" width="256">
 </p>
 
+Using 64 for both mean and standard deviation gives the following results : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-expose/exposure-2.jpg?raw=true"height="256" width="256">
+</p>
+
+One understand easily that exposure correction can lead to strong image deterioration. Both mean and standard deviation used should not differ to much from the original image statistical quantities.
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
