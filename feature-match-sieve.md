@@ -8,11 +8,24 @@ The _feature-match-sieve_ software expect the following parameters. Starting wit
 
 	--input -i
 
-	Path of the input image.
+	Path of the input matches file.
 
 	--output -o
 
-	Path of the output keypoints file.
+	Path of the output matches file.
+
+Sieve parameters : 
+
+	--strenght -s, --minimum -m, --maximum -a
+
+	Sieve parameters. See below their usage.
+
+Software switch : 
+
+	--stat-dist -r
+
+	Performs statistical filtering based on matches disparity value. Matches that have
+	a disparity bigger the the standard deviation times --strenght are removed.
 
 
 ## Demonstration
