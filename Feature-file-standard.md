@@ -19,7 +19,7 @@ The number of keypoints is not limited by the file format.
 
 ## Standards for matches files
 
-Matches files start with the number of matches carried by the file. Then, each line of the file stores one matches descriptor. The first value is the index of the keypoint in the first image. Then, the x and y coordinates of this keypoint are given. The three next values are the same for the keypoint in the second image.
+Matches files start with the number of matches carried by the file. Then, each line of the file stores one matches descriptor. The first value is the index of the keypoint in the keypoints file of the first image. Then, the x and y coordinates of this keypoint are given. The three next values are the same for the keypoint in the second image.
 
 	1588
 	478 644 1143.16 434.755 1179.46 400.729
