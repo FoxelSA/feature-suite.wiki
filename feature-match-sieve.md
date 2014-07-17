@@ -1,6 +1,8 @@
 ## Overview
 
-The _feature-match-sieve_ software 
+The _feature-match-sieve_ software provides basic sieves for matches filtering. Its use is specifically designed for cases where no filtering based on camera poses can be performed.
+
+The proposed sieve are fully based on the matches list, without any other external parameters. Statistical and dichotomous are availables and detailed below.
 
 ## Usage
 
@@ -42,7 +44,12 @@ Software switch for sieve selection :
 
 	Performs the same statistical filtering than --stat-disp, but considering normalized
 	disparity values. The normalization is simply achieve deviding each components by
-	the norm.
+	the norm and --strenght parameter is used the same way as for --stat-flow sieve.
+
+	--dich-slop -d
+
+	Performs a dichotomous filtering based on matches disparity slope. The matches that
+	have the same slope as the statistically most represented one are kept.
 
 ## Demonstration
 
