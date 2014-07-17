@@ -2,6 +2,8 @@
 
 The _feature-image-equal_ takes two images as input. According to parameters, its role is to fit both image exposition. It can align both image on the lowest exposure or the contrary. As output, both images are exported.
 
+Grayscale images are expected by the software. If color images are given as input, the [OpenCV](opencv.org) image reader convert it automatically in grayscale.
+
 ## Usage
 
 The _feature-image-equal_ software expect the following parameters. Starting with the stream parameters : 
