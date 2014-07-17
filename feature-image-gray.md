@@ -30,7 +30,7 @@ Considering the following image taken at Geneva using an [Eyesis4Pi](http://www3
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/rectilinear-1.jpg?raw=true"height="256" width="256"> &nbsp;
 </p>
 
-and considering the usual luminance weight for the layer combination, the following result is obtained : 
+and considering the usual luminance weights for the layers combination, the following result is obtained : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-1.jpg?raw=true"height="256" width="256"> &nbsp;
