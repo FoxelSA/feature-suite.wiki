@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-key-view_ software is used to overimpose the generated keypoints and the image on which keypoints have been generated. It provides a simple way of analyzing algorithms results like SIFT and SURF.
+The _feature-key-view_ software is used to overimpose the generated keypoints on the image on which keypoints have been generated. It provides a simple way of analyzing algorithms results like SIFT and SURF.
 
 ## Usage
 
