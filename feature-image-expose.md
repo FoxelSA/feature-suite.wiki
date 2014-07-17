@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-image-expose_ software is dedicated to image exposure correction. The exposure correction is performed through statistical quantities of pixel components. The process simply fit the statistical quantities of the chromatic information according to parameters.
+The _feature-image-expose_ software is dedicated to image exposure correction. The exposure correction is performed through statistical quantities of pixel components. The process simply fit the statistical quantities of the chromatic values according to parameters.
 
 ## Usage
 
@@ -18,11 +18,11 @@ Exposure correction parameters :
 
 	--mean -m
 
-	Mean of the chromatic information of the desired output image.
+	Mean of the chromatic values of the desired output image.
 
 	--stdd -s
 
-	Standard deviation of the chromatic information of the desired output image.
+	Standard deviation of the chromatic values of the desired output image.
 
 ## Demonstration
 
