@@ -2,7 +2,7 @@
 
 The _feature-key-SIFT_ software provides a front-end to the SIFT implementation offered by the [OpenCV](opencv.org) library. Taking an image as input, it generates a list of keypoints that are the exported in an output file.
 
-The software expect grayscale images. When a color image is passed, the software use the OpenCV grayscale importation mode.
+Grayscale images are expected by the software. If color images are given as input, the OpenCV image reader convert it automatically into grayscale images.
 
 ## Usage
 
