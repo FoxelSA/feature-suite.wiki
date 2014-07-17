@@ -29,7 +29,7 @@ Prefiltering parameters :
 	--edge-x -x, --edge-y -y
 
 	Size, in pixels, of the image edges. Keypoints that are detected outside of 
-	those edge are not exported in the keypoints file.
+	those edges are not exported in the output file.
 
 ## Demonstration
 
