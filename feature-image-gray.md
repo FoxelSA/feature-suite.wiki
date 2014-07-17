@@ -20,7 +20,7 @@ Linear combination parameters :
 
 	Weights of the chromatic layer. The sum of the three values should be one.
 
-If the weights are not in [0,1] with sum equal to one, capacity overflow are handled by OpenCV.
+If the weights are not in [0,1] with sum equal to one, capacity overflow are handled by [OpenCV](opencv.org).
 
 ## Demonstration
 
