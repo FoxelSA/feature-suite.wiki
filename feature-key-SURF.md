@@ -53,7 +53,7 @@ Changing the value of the hessian parameter, the number of generated keypoints c
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SURF/keypoint-2.jpg?raw=true"height="256" width="256">
 </p>
 
-The two last image are generated using the [feature-key-view](feature-key-view) software.
+The two last images are generated using the [feature-key-view](feature-key-view) software.
 
 ## Compilation
 
