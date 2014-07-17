@@ -20,6 +20,8 @@ Linear combination parameters :
 
 	Weight of the chromatic layer. The sum of the three values should be one.
 
+If the weights are not in [0,1] with sum equal to one, capacity overflow are handled by OpenCV.
+
 ## Demonstration
 
 Considering the following image taken at Geneva using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) : 
