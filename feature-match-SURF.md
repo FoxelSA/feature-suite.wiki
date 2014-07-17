@@ -22,7 +22,7 @@ OpenCV SURF implementation parameters :
 
 	--extended -t (OpenCV : extended)
 	--upright -u (OpenCV : upright)
-	--layer -l (OpenCV : nOctaveLayers)
+	--layer -y (OpenCV : nOctaveLayers)
 	--octave -a (OpenCV : nOctaves)
 	--hessian -s (OpenCV : hessianThreshold)
 
