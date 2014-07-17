@@ -4,7 +4,7 @@ The _feature-match-view_ software provides a way of visualizing matches between 
 
 ## Usage
 
-The _feature-match-view_ software expect the following parameters. The parameters are : 
+The _feature-match-view_ software expect the following parameters : 
 
 	--input-a -i, --input-b -j
 
