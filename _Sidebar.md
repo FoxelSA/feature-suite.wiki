@@ -10,4 +10,5 @@ Presentation : image keypoints
 
 [feature-key-scale](feature-key-scale) <br>
 [feature-key-SIFT](feature-key-SIFT) <br>
-[feature-key-SURF](feature-key-SURF)
+[feature-key-SURF](feature-key-SURF) <br>
+[feature-key-view](feature-key-view)
