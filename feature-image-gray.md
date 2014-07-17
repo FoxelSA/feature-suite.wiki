@@ -22,6 +22,32 @@ Linear combination parameters :
 
 ## Demonstration
 
+Considering the following image taken at Geneva using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/rectilinear-1.jpg?raw=true"height="256" width="256"> &nbsp;
+</p>
+
+and considering the usual luminance weight for the layer combination, the following result is obtained : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-1.jpg?raw=true"height="256" width="256"> &nbsp;
+</p>
+
+Considering zero as red and green weights and one for the blue layer, the result is given by : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-2.jpg?raw=true"height="256" width="256"> &nbsp;
+</p>
+
+Setting to zero the weights of the red and blue channels gives the following image : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-3.jpg?raw=true"height="256" width="256"> &nbsp;
+</p>
+
+The linear combination weights can have any value. This allow to go a bit further than simple grayscale conversion.
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
