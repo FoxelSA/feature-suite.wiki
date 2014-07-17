@@ -53,6 +53,13 @@ Software switch for sieve selection :
 
 ## Demonstration
 
+Considering the two rectilinear images extracted from panoramas taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Geneva : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/rectilinear-1.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/rectilinear-2.jpg?raw=true"height="256" width="256">
+</p>
+
 The two last image are generated using the [feature-match-view](feature-match-view) software.
 
 ## Compilation
