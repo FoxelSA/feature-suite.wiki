@@ -20,12 +20,23 @@ Sieve parameters :
 
 	Sieve parameters. See below their usage.
 
-Software switch : 
+Software switch for sieve selection : 
 
 	--stat-dist -r
 
 	Performs statistical filtering based on matches disparity value. Matches that have
 	a disparity bigger the the standard deviation times --strenght are removed.
+
+	--thre-dist -t
+
+	Performs a threshold filtering based on matches disparity value. Matches that have
+	a disparity outside the range defined by --minimum and --maximum are removed.
+
+	--stat-disp -d
+
+	Peforms a statistical filtering based on both x and y component of the matches disparity.
+	Matches that have or both component bigger than their own standard deviation times 
+	--strenght parameter are removed.
 
 
 ## Demonstration
