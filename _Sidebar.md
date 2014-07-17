@@ -20,6 +20,6 @@ Presentation : image matches
 [feature-match-SURF](feature-match-SURF) <br>
 [feature-match-view](feature-match-view)
 
-Presentation : standards
+Presentation : file standards
 
 [Feature file standard](Feature file standard)
