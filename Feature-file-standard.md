@@ -15,7 +15,7 @@ A typical keypoints file starts as follow :
 	1619.65 1422.05 1.88516 200.793 0.0546359 3539455
 	...
 
-The number of keypoint is not limited by the file format.
+The number of keypoints is not limited by the file format.
 
 ## Standards for matches files
 
@@ -28,4 +28,4 @@ Matches files start with the number of matches carried by the file. Then, each l
 	620 786 1135.02 507.123 1171.04 474.402
 	...
 
-As for keypoints file, the number of matches is not limited.
+As for keypoints files, the number of matches is not limited.
