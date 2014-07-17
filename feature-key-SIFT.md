@@ -22,7 +22,7 @@ OpenCV SIFT implementation parameters :
 	--edge -e (OpenCV : edgeThreshold)
 	--sigma -s (OpenCV : sigma)
 
-	OpenCV SIFT parameters. Please see OpenCV documentation for more information.
+	OpenCV SIFT parameters. Please see [OpenCV](opencv.org) documentation for more information.
 
 Prefiltering parameters : 
 
