@@ -12,7 +12,9 @@ Presentation : image transformation
 [feature-image-expose](feature-image-expose) <br>
 [feature-image-gray](feature-image-gray)
 
-Presentation : keypoint extraction
+Presentation : keypoint manipulation
+
+[feature-key-scale](feature-key-scale)
 
 ## Dependencies and compilation
 
