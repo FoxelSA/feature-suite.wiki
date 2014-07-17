@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-key-SIFT_ software provides a front-end to the SIFT implementation in OpenCV. Taking an image as input, it generate a list of keypoints that are the exported in a keypoints file.
+The _feature-key-SIFT_ software provides a front-end to the SIFT implementation in [OpenCV](opencv.org). Taking an image as input, it generate a list of keypoints that are the exported in a keypoints file.
 
 ## Usage
 
@@ -22,7 +22,7 @@ OpenCV SIFT implementation parameters :
 	--edge -e (OpenCV : edgeThreshold)
 	--sigma -s (OpenCV : sigma)
 
-	OpenCV SIFT parameters. Please see [OpenCV](opencv.org) documentation for more information.
+	OpenCV SIFT parameters. Please see OpenCV documentation for more information.
 
 Prefiltering parameters : 
 
