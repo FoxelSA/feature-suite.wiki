@@ -39,6 +39,18 @@ Taking the following image extracted from a panorama taken using an [Eyesis4Pi](
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SURF/rectilinear-1.jpg?raw=true"height="256" width="256">
 </p>
 
+after grayscale conversion, the image is send to the software. The generated keypoints list is overimposed on the following image : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SURF/keypoint-1.jpg?raw=true"height="256" width="256">
+</p>
+
+Changing the value of the hessian parameter, the number of generated keypoints can be augmented or reduced : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-key-SURF/keypoint-2.jpg?raw=true"height="256" width="256">
+</p>
+
 The two last image are generated using the [feature-key-view](feature-key-view) software.
 
 ## Compilation
