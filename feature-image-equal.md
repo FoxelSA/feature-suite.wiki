@@ -31,7 +31,7 @@ Considering the two following grayscale images taken using an [Eyesis4Pi](http:/
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-b.jpg?raw=true"height="256" width="256">
 </p>
 
-the exported images by _feature-image-equal_ using highest exposure alignment mode are given by the following images : 
+the exported images using highest exposure alignment mode are given by the following images : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-c.jpg?raw=true"height="256" width="256"> &nbsp;
