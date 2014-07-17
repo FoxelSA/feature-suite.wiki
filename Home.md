@@ -26,6 +26,10 @@ Presentation : image matches
 [feature-match-SURF](feature-match-SURF) <br>
 [feature-match-view](feature-match-view)
 
+Because keypoints generator and matcher are separate softwares, ASCII file are use for communication between them. The following pages gives the file format standards : 
+
+[Feature file standard](Feature file standard)
+
 ## Dependencies and compilation
 
 The feature-suite require the GNU g++ compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/norama-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
