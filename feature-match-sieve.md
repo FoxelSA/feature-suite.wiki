@@ -37,7 +37,7 @@ Software switch for sieve selection :
 	--stat-disp -d
 
 	Peforms a statistical filtering based on both x and y component of the matches 
-	disparity. Matches that have or both component bigger than their own standard 
+	disparity. Matches that have one or both components bigger than their own standard 
 	deviation times --strenght parameter are removed.
 
 	--stat-flow -f
