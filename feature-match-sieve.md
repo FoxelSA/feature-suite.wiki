@@ -43,7 +43,7 @@ Software switch for sieve selection :
 	--stat-flow -f
 
 	Performs the same statistical filtering than --stat-disp, but considering normalized
-	disparity values. The normalization is simply achieve deviding each components by
+	disparity values. The normalization is simply achieved dividing each components by
 	the norm and --strenght parameter is used the same way as for --stat-flow sieve.
 
 	--dich-slop -d
