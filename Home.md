@@ -21,7 +21,8 @@ Presentation : image keypoints
 
 Presentation : image matches
 
-[feature-match-sieve](feature-match-sieve)
+[feature-match-sieve](feature-match-sieve) <br>
+[feature-match-view](feature-match-view)
 
 ## Dependencies and compilation
 
