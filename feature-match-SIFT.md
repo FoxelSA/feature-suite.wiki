@@ -30,7 +30,7 @@ OpenCV SIFT implementation parameters :
 
 ## Demonstration
 
-Demonstration of typical results and mandatory filtering process of keypoint matcher can be found on the [feature-match-sieve] page.
+Demonstration of typical results and mandatory filtering process of keypoint matcher can be found on the [feature-match-sieve](feature-match-sieve) page.
 
 ## Compilation
 
