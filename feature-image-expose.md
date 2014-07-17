@@ -26,7 +26,7 @@ Exposure correction parameters :
 
 ## Demonstration
 
-Considering the following rectilinear image from a panorama taken [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+Considering the following rectilinear image extracted from a panorama taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera riding a bike : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-expose/rectilinear-1.jpg?raw=true"height="256" width="256">
