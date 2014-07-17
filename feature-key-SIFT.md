@@ -31,9 +31,6 @@ Prefiltering parameters :
 	Size, in pixels, of the image edges. Keypoints that are detected outside of 
 	those edge are not exported in the keypoints file.
 
-
-If the weights are not in [0,1] with sum equal to one, capacity overflow are handled by OpenCV.
-
 ## Demonstration
 
 Considering the following image taken with an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Geneva : 
