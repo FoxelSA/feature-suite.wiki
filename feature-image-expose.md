@@ -6,14 +6,6 @@ The _feature-image-expose software is dedicated to image exposure correction. Th
 
 The _feature-image-expose_ software expect the following parameters. Starting with the stream parameters : 
 
-	--input-a -a, --input-b -b
-
-	Path of the two input images.
-
-	--output-a -c, --output-b -d
-
-	Path of the two output images. Output image a correspond to input image a.
-
 	--input -i
 
 	Path of the input image.
@@ -33,6 +25,9 @@ Exposure correction parameters :
 	Standard deviation of the chromatic information of the desired output image.
 
 ## Demonstration
+
+Considering the following rectilinear image from a panorama taken [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
+
 
 
 ## Compilation
