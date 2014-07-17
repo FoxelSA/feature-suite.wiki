@@ -2,7 +2,7 @@
 
 The _feature-match-sieve_ software provides basic sieves for matches filtering. Its use is specifically designed for cases where no filtering based on camera poses can be performed.
 
-The proposed sieve are fully based on the matches list, without any other external parameters. Statistical, threshold and dichotomous are availables and detailed below.
+The proposed sieves are fully based on the matches list, without any other external parameters. Statistical, threshold and dichotomous are availables and detailed below.
 
 ## Usage
 
