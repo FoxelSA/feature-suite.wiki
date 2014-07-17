@@ -15,6 +15,7 @@ Presentation : image transformation
 Presentation : keypoint manipulation
 
 [feature-key-scale](feature-key-scale)
+[feature-key-SIFT](feature-key-SIFT)
 
 ## Dependencies and compilation
 
