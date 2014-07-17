@@ -67,7 +67,7 @@ and assuming information on camera poses are unknown, the SIFT keypoint generato
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-sieve/match-2.jpg?raw=true"height="256" width="256">
 </p>
 
-One has to keep in mind that matches filtering without any information on camera poses is a difficult task. Usually, to obtain satisfying results, many sieve passes are necessary.
+One has to keep in mind that matches filtering without any information on camera poses is a difficult task. Usually, to obtain satisfying results, many sieve passes are necessary. Moreover, sieve parameters are usually function of images.
 
 The two last image are generated using the [feature-match-view](feature-match-view) software.
 
