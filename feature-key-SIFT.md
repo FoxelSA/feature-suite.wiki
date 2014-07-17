@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-key-SIFT_ software provides a front-end to the SIFT implementation provided by the [OpenCV](opencv.org) library. Taking an image as input, it generates a list of keypoints that are the exported in a output file.
+The _feature-key-SIFT_ software provides a front-end to the SIFT implementation offer by the [OpenCV](opencv.org) library. Taking an image as input, it generates a list of keypoints that are the exported in a output file.
 
 ## Usage
 
