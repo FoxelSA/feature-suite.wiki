@@ -4,7 +4,7 @@ The _feature-key-view_ software is used to overimpose the generated keypoints on
 
 ## Usage
 
-The _feature-key-view_ software expect the following parameters. Starting with the stream parameters : 
+The _feature-key-view_ software expect the following parameters. The parameters are : 
 
 	--input -i
 
