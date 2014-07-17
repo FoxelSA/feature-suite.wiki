@@ -1,6 +1,6 @@
 ## Overview
 
-Communication between keypoint generator and matcher softwares is performed through ASCII file. The most simple form is considered by the feature-suite. The following section describes the file standards expected by the suite softwares.
+Communication between keypoint generator and matcher softwares is performed through ASCII files. The most simple form is considered by the feature-suite. The following section describes the file standards expected by the suite softwares.
 
 ## Standards for keypoints files
 
