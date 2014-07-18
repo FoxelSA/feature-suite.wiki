@@ -28,6 +28,13 @@ Fundamental condition parameter :
 
 ## Demonstration
 
+Considering the following couple of image taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Montpellier city center : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/rectilinear-3.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/rectilinear-4.jpg?raw=true"height="256" width="256">
+</p>
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
