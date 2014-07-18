@@ -49,6 +49,13 @@ Using Flann matcher algorithm, a small amount of matches is generated. Applying 
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-3.jpg?raw=true"height="256" width="256">
 </p>
 
+Having good matches to perform fundamental matrix estimation, a second set of keypoints are generated for both images using SIFT with parameters ensuring a large collection of keypoints. The second set of keypoint are shown for both image on the following images : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-1-2.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-2-2.jpg?raw=true"height="256" width="256">
+</p>
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
