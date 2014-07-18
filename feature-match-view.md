@@ -20,7 +20,7 @@ The _feature-match-view_ software expect the following parameters :
 
 ## Demonstration
 
-Demonstration of _feature-match-view_ can be found on the [feature-match-sieve](feature-match-sieve) page.
+Demonstration of _feature-match-view_ can be found on the [feature-match-sieve](feature-match-sieve) and [feature-match-ff](feature-match-ff) pages.
 
 ## Compilation
 
