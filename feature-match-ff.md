@@ -56,6 +56,15 @@ Having good matches to perform fundamental matrix estimation, a second set of ke
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-2-2.jpg?raw=true"height="256" width="256">
 </p>
 
+Flann algorithm is then used to extract matches from the second set of keypoints. The sieve implemented in _feature-match-ff_ is then applied on this second set of keypoints using the filtered first set of matches to derive the filtered second set of matches. The two images below shows the raw matches obtained through the second set of keypoints and the result of the fundamental matrix filter : 
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-2.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-4.jpg?raw=true"height="256" width="256">
+</p>
+
+
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
