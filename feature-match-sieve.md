@@ -32,7 +32,7 @@ Software switch for sieve selection :
 	--thre-dist -t
 
 	Performs a threshold filtering based on matches disparity value. Matches that have
-	a disparity outside the range defined by --minimum and --maximum are removed.
+	a disparity outside of the range defined by --minimum and --maximum are removed.
 
 	--stat-disp -d
 
