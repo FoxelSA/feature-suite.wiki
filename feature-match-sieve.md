@@ -76,7 +76,7 @@ Repeating the same operation using SURF instead of SIFT, the left image below sh
 
 One has to keep in mind that matches filtering without any information on camera poses is a difficult task. Usually, to obtain satisfying results, many sieve passes are necessary. Moreover, sieve parameters are usually function of images.
 
-The two last images are generated using the [feature-match-view](feature-match-view) software.
+The four last images are generated using the [feature-match-view](feature-match-view) software.
 
 ## Compilation
 
