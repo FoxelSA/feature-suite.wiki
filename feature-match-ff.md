@@ -28,14 +28,14 @@ Fundamental condition parameter :
 
 ## Demonstration
 
-Considering the following couple of image taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Montpellier city center : 
+Considering the following couple of images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Montpellier city center : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/rectilinear-3.jpg?raw=true"height="256" width="256"> &nbsp;
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/rectilinear-4.jpg?raw=true"height="256" width="256">
 </p>
 
-the images are converted into grayscale images and their exposure are corrected using [feature-image-expose](feature-image-expose). A first set of keypoints are generated using SIFT algorithm for both images. SIFT parameters are set to obtain a small number of keypoint, assuming matching is easier in this case. The following image shows the generated keypoints : 
+and after grayscale conversion and exposure are correction using [feature-image-expose](feature-image-expose), a first set of keypoints are generated using SIFT algorithm on both images. SIFT parameters are set to obtain a small number of keypoint, assuming matching is easier in this case. The following image shows the generated keypoints : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-1-1.jpg?raw=true"height="256" width="256"> &nbsp;
