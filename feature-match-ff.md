@@ -63,7 +63,7 @@ Flann algorithm is then used to extract matches from the second set of keypoints
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-4.jpg?raw=true"height="256" width="256">
 </p>
 
-
+One can see how it is possible to extract reasonable amount of good matches using this process. Of course, missmatches will always remains and lead to outliers.
 
 ## Compilation
 
