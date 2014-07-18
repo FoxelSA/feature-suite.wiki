@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-match-ff_ software applies a sieve on matches based on the fundamental matrix estimation. The sieve itself is based on a threshold condition depending on epipolar line distance. In order to compute the fundamental matrix estimation, a set of good match have to be given.
+The _feature-match-ff_ software applies a sieve on matches based on the fundamental matrix estimation. The sieve itself is based on a threshold condition depending on epipolar line distance. In order to compute the fundamental matrix estimation, a set of good matches have to be given.
 
 This software is designed to be used when information on camera poses are completely unknown. The strategy is to obtain a first set of matches that are strongly filtered, typically using successive sieves implemented in [feature-match-seive](feature-match-seive). The estimation is the made considering the remaining matches. As the estimation is known, a second large set of matches are injected through the fundamental matrix sieve. In some way, _feature-match-ff_ software can be seen as an matches number amplifier.
 
