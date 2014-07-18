@@ -42,7 +42,7 @@ and after grayscale conversion and exposure correction, a first set of keypoints
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-2-1.jpg?raw=true"height="256" width="256">
 </p>
 
-Using Flann matcher algorithm, a small amount of matches is generated. Applying two successive statistical sieves on disparities length and three successive sieves on normalized disparities direction, we obtain the small set of good matches needed for fundamental matrix estimation. The two images below shows the raw and filtered matches obtain through this process : 
+Using Flann matcher algorithm, a small amount of matches is generated. Applying two successive statistical sieves on disparities length and three successive sieves on disparities direction, we obtain the small set of good matches needed for fundamental matrix estimation. The two images below shows the raw and filtered matches obtain through this process : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
