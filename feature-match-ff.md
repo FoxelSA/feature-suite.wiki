@@ -65,6 +65,8 @@ Flann algorithm is then used to extract matches from the second set of keypoints
 
 One can see how it is possible to extract reasonable amount of good matches using this process. Missmatches will of course always remains and lead to outliers. Complementary statistical sieves can also be applied after fundamental matrix filtering to remove the remaining outliers.
 
+The images that show matches are obtained using [feature-match-view](feature-match-view) software.
+
 ## Compilation
 
 The software binary can be build using its specific makefile by simply typing in its base directory :
