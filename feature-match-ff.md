@@ -46,7 +46,7 @@ Using Flann matcher algorithm, a small amount of matches is generated. Applying 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-2.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-3.jpg?raw=true"height="256" width="256">
 </p>
 
 ## Compilation
