@@ -35,7 +35,7 @@ Considering the following couple of images taken using an [Eyesis4Pi](http://www
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/rectilinear-4.jpg?raw=true"height="256" width="256">
 </p>
 
-and after grayscale conversion and exposure correction, a first set of keypoints are generated using SIFT algorithm on both images. SIFT parameters are set to obtain a small number of keypoint, assuming matching is easier in this case. The following image shows the generated keypoints : 
+and after grayscale conversion and exposure correction, a first set of keypoints are generated using SIFT algorithm on both images. SIFT parameters are set to obtain a small number of keypoints. The following images shows the generated keypoints : 
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-1-1.jpg?raw=true"height="256" width="256"> &nbsp;
