@@ -4,7 +4,7 @@ The _feature-match-SIFT_ software is a front-end for [OpenCV](opencv.org) implem
 
 ## Usage
 
-The _feature-match-SIFT_ software expect the following parameters. Starting with the stream parameters : 
+The _feature-match-SIFT_ software expect the following stream parameters : 
 
 	--input-a -i, --input-b -j
 
