@@ -1,6 +1,6 @@
 ## Overview
 
-The _feature-match-SIFT_ software is a front-end for [OpenCV](opencv.org) implemented Flann matcher adapted to OpenCV SIFT implementation. It takes two input images and the keypoints files associated with the two images and generates the matches file as output.
+The _feature-match-SIFT_ software is a front-end for [OpenCV](opencv.org) implemented Flann matcher adapted to OpenCV SIFT implementation descriptors. It takes two input images and the keypoints files associated with the two images and generates the matches file as output.
 
 ## Usage
 
@@ -17,16 +17,6 @@ The _feature-match-SIFT_ software expect the following parameters. Starting with
 	--output -o
 
 	Path of the output matches file.
-
-OpenCV SIFT implementation parameters : 
-
-	--maximum -m (OpenCV : nfeatures)
-	--octave -a (OpenCV : nOctaveLayers)
-	--contrast -c (OpenCV : contrastThreshold)
-	--edge -e (OpenCV : edgeThreshold)
-	--sigma -s (OpenCV : sigma)
-
-	OpenCV SIFT parameters. Please see OpenCV documentation for more information.
 
 ## Demonstration
 
