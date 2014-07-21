@@ -2,6 +2,8 @@
 
 The _feature-match-SURF_ software is a front-end for [OpenCV](opencv.org) implemented Flann matcher adapted to OpenCV SURF implementation descriptors. It expect two input images and the keypoints files associated as input and generates the matches file as output.
 
+Grayscale images are expected by the software. If color images are given as input, the OpenCV image reader convert it automatically into grayscale images.
+
 ## Usage
 
 The _feature-match-SURF_ software expect the following stream parameters : 
