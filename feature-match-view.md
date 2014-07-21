@@ -1,6 +1,8 @@
 ## Overview
 
-The _feature-match-view_ software provides a way of visualizing matches between two images. The two image are converted into grayscale and are then considered as a chromatic layer of the created output image. The matches are drawn using simple lines.
+The _feature-match-view_ software provides a way of visualizing matches between two images. The two images are then considered as a chromatic layer of the created output image. The matches are drawn using simple lines.
+
+Grayscale images are expected by the software. If color images are given as input, the OpenCV image reader convert it automatically into grayscale images.
 
 ## Usage
 
