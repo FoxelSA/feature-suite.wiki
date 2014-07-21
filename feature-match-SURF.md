@@ -18,16 +18,6 @@ The _feature-match-SURF_ software expect the following parameters. Starting with
 
 	Path of the output matches file.
 
-OpenCV SURF implementation parameters : 
-
-	--extended -t (OpenCV : extended)
-	--upright -u (OpenCV : upright)
-	--layer -y (OpenCV : nOctaveLayers)
-	--octave -a (OpenCV : nOctaves)
-	--hessian -s (OpenCV : hessianThreshold)
-
-	OpenCV SURF parameters. Please see OpenCV documentation for more information.
-
 ## Demonstration
 
 Demonstration of typical results and mandatory filtering process of keypoint matcher can be found on the [feature-match-sieve](feature-match-sieve) page.
