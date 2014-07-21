@@ -14,7 +14,7 @@ The _feature-match-view_ software expect the following parameters :
 
 	--output -o
 
-	Path of the output output image.
+	Path of the output image.
 
 	--matchfile -m
 
