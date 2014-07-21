@@ -2,6 +2,8 @@
 
 The _feature-match-SIFT_ software is a front-end for [OpenCV](opencv.org) implemented Flann matcher adapted to OpenCV SIFT implementation descriptors. It takes two input images and the keypoints files associated with the two images and generates the matches file as output.
 
+Grayscale images are expected by the software. If color images are given as input, the OpenCV image reader convert it automatically into grayscale images.
+
 ## Usage
 
 The _feature-match-SIFT_ software expect the following stream parameters : 
