@@ -6,7 +6,7 @@ Grayscale images are expected by the software. If color images are given as inpu
 
 ## Usage
 
-The _feature-key-SURF_ software expect the following stream parameters : 
+The _feature-key-SURF_ software expect the following parameters. Starting with the stream parameters : 
 
 	--input -i
 
@@ -15,6 +15,23 @@ The _feature-key-SURF_ software expect the following stream parameters :
 	--output -o
 
 	Path of the output keypoints file.
+
+OpenCV SURF implementation parameters :
+
+	--extended -t (OpenCV : extended)
+	--upright -u (OpenCV : upright)
+	--layer -l (OpenCV : nOctaveLayers)
+	--octave -a (OpenCV : nOctaves)
+	--hessian -s (OpenCV : hessianThreshold)
+
+	OpenCV SURF parameters. Please see OpenCV documentation for more information.
+
+Prefiltering parameters :
+
+	--edge-x -x, --edge-y -y
+
+	Size, in pixels, of the image edges. Keypoints that are detected outside of
+	those edges are not exported in the output file.
 
 ## Demonstration
 
