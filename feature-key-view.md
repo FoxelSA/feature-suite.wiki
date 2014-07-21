@@ -2,6 +2,8 @@
 
 The _feature-key-view_ software is used to overimpose the generated keypoints on the image on which keypoints have been generated. It provides a simple way of analyzing algorithms results like SIFT and SURF.
 
+Grayscale images are expected by the software. If color images are given as input, the OpenCV image reader convert it automatically into grayscale images.
+
 ## Usage
 
 The _feature-key-view_ software expect the following parameters : 
