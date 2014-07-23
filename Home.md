@@ -34,16 +34,21 @@ Because keypoints generator and matcher are separate softwares, ASCII files are 
 
 [Feature file standard](Feature file standard)
 
-## Dependencies and compilation
+## Dependencies
 
-The feature-suite require the GNU g++ compiler and make to build the binaries. Library dependencies can be found in the [copyright](https://github.com/FoxelSA/feature-suite/blob/master/COPYRIGHT.md) file. The documentation is generate using doxygen through make.
+The feature-suite comes with the following dependencies : 
 
-To build the binaries using make, use the command : 
+*   __OpenCV 2.4.6__<br />
+    <[http://opencv.org/](http://opencv.org/)>
 
-	make clean && make all
-
-To generate the documentation, use the command : 
+The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). To generate the documentation, use the command : 
 
 	make documentation
 
 When documentation is generated, the previous one is preliminary removed.
+
+## Compilation
+
+To build the binaries using make, use the command : 
+
+	make clean && make all
