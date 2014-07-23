@@ -42,9 +42,7 @@ The feature-suite comes with the following dependencies :
 
 Documentation is build using doxygen : 
 
-* __doxygen__ <[doxygen](http://www.stack.nl/~dimitri/doxygen/)>
-
-The documentation is generated using [doxygen](http://www.stack.nl/~dimitri/doxygen/). 
+* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
 
 ## Compilation
 
