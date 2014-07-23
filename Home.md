@@ -38,7 +38,7 @@ Because keypoints generator and matcher are separate softwares, ASCII files are 
 
 The feature-suite comes with the following dependencies : 
 
-* __OpenCV 2.4.6__ <opencv](http://opencv.org/)>
+* __OpenCV 2.4.6__ <[opencv repository](https://github.com/Itseez/opencv/tree/2.4.6)>
 
 Documentation is build using doxygen : 
 
