@@ -1,8 +1,6 @@
-## Overview
+## Overview - feature-suite 0.1 (v0.1)
 
 The feature-suite provides tools in the context of automatic image matching. The suite is separated into small softwares that solve a specific part of the problem. It is designed so in order to perform research using each software as a brick of the overall solver.
-
-_This wiki documents feature-suite 0.1 (v0.1) / july 2014_
 
 ## Presentation
 
