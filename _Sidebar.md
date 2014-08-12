@@ -3,22 +3,22 @@
 
 &nbsp; Presentation : image transform
 
- * [feature-image-equal](feature-image-equal) <br>
- * [feature-image-expose](feature-image-expose) <br>
+ * [feature-image-equal](feature-image-equal)
+ * [feature-image-expose](feature-image-expose)
  * [feature-image-gray](feature-image-gray)
 
 &nbsp; Presentation : image keypoints
 
- * [feature-key-SIFT](feature-key-SIFT) <br>
- * [feature-key-SURF](feature-key-SURF) <br>
+ * [feature-key-SIFT](feature-key-SIFT)>
+ * [feature-key-SURF](feature-key-SURF)
  * [feature-key-view](feature-key-view)
 
 &nbsp; Presentation : image matches
 
- * [feature-match-sieve](feature-match-sieve) <br>
- * [feature-match-ff](feature-match-ff) <br>
- * [feature-match-SIFT](feature-match-SIFT) <br>
- * [feature-match-SURF](feature-match-SURF) <br>
+ * [feature-match-sieve](feature-match-sieve)
+ * [feature-match-ff](feature-match-ff)
+ * [feature-match-SIFT](feature-match-SIFT)
+ * [feature-match-SURF](feature-match-SURF)
  * [feature-match-view](feature-match-view)
 
 &nbsp; Presentation : file operations
@@ -29,8 +29,8 @@
 
  * [Feature file standard](Feature file standard)
 
-&nbsp; Development : 
+&nbsp; Development : logs 
 
- * [Development page](Development)
+ * [Development logs](Development)
 
 <br>
