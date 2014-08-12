@@ -8,7 +8,7 @@ This page gives access to development history. It gives the added features accor
 
 Addition : [feature-image-equal](feature-image-equal) <br>
 Addition : [feature-image-expose](feature-image-expose) <br>
-Addition : [feature-image-gray](feature-image-gray)
+Addition : [feature-image-gray](feature-image-gray) <br>
 Addition : [feature-key-SIFT](feature-key-SIFT) <br>
 Addition : [feature-key-SURF](feature-key-SURF) <br>
 Addition : [feature-key-view](feature-key-view) <br>
