@@ -10,11 +10,13 @@ The _feature-match-ff_ software expect the following parameters. Starting with t
 
 	--strict -s
 
-	Path to the matches file containing matches that are assumed to be good.
+	Path to the matches file containing matches that are assumed
+	to be good.
 
 	--input -i
 
-	Path to the matches file containing matches on which filtering is applied.
+	Path to the matches file containing matches on which filtering
+	is applied.
 
 	--output -o
 
