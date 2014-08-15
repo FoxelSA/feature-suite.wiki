@@ -24,14 +24,15 @@ OpenCV SURF implementation parameters :
 	--octave -a (OpenCV : nOctaves)
 	--hessian -s (OpenCV : hessianThreshold)
 
-	OpenCV SURF parameters. Please see OpenCV documentation for more information.
+	OpenCV SURF parameters. Please see OpenCV documentation for
+	more information.
 
 Prefiltering parameters :
 
 	--edge-x -x, --edge-y -y
 
-	Size, in pixels, of the image edges. Keypoints that are detected outside of
-	those edges are not exported in the output file.
+	Size, in pixels, of the image edges. Keypoints that are detected
+	outside of those edges are not exported in the output file.
 
 ## Demonstration
 
