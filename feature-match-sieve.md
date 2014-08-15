@@ -26,30 +26,35 @@ Software switch for sieve selection :
 
 	--stat-dist -r
 
-	Performs statistical filtering based on matches disparity value. Matches that have
-	a disparity bigger the the standard deviation times --strenght are removed.
+	Performs statistical filtering based on matches disparity value.
+	Matches that have a disparity bigger the the standard deviation
+	times --strenght are removed.
 
 	--thre-dist -t
 
-	Performs a threshold filtering based on matches disparity value. Matches that have
-	a disparity outside of the range defined by --minimum and --maximum are removed.
+	Performs a threshold filtering based on matches disparity value. 
+	Matches that have a disparity outside of the range defined by 
+	--minimum and --maximum are removed.
 
 	--stat-disp -d
 
-	Peforms a statistical filtering based on both x and y components of the matches 
-	disparity. Matches that have one or both components bigger than their own standard 
-	deviation times --strenght parameter are removed.
+	Peforms a statistical filtering based on both x and y components
+	of the matches disparity. Matches that have one or both components
+	bigger than their own standard deviation times --strenght parameter
+	are removed.
 
 	--stat-flow -f
 
-	Performs the same statistical filtering than --stat-disp, but considering normalized
-	disparity values. The normalization is simply achieved by dividing each component by
-	the norm and --strenght parameter is used the same way as for --stat-disp sieve.
+	Performs the same statistical filtering than --stat-disp, but considering
+	normalized disparity values. The normalization is simply achieved by
+	dividing each component by the norm and --strenght parameter is used the
+	same way as for --stat-disp sieve.
 
 	--dich-slop -d
 
-	Performs a dichotomous filtering based on matches disparity slope. The matches that
-	have the same slope as the statistically most represented one are kept.
+	Performs a dichotomous filtering based on matches disparity slope. The
+	matches that have the same slope as the statistically most represented
+	one are kept.
 
 ## Demonstration
 
