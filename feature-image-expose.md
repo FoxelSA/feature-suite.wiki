@@ -22,7 +22,8 @@ Exposure correction parameters :
 
 	--stdd -s
 
-	Standard deviation of the chromatic values of the desired output image.
+	Standard deviation of the chromatic values of the desired output
+	image.
 
 ## Demonstration
 
