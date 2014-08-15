@@ -45,16 +45,16 @@ Software switch for sieve selection :
 
 	--stat-flow -f
 
-	Performs the same statistical filtering than --stat-disp, but considering
-	normalized disparity values. The normalization is simply achieved by
-	dividing each component by the norm and --strenght parameter is used the
-	same way as for --stat-disp sieve.
+	Performs the same statistical filtering than --stat-disp, but
+	considering normalized disparity values. The normalization is simply
+	achieved by dividing each component by the norm and --strenght 
+	parameter is used the same way as for --stat-disp sieve.
 
 	--dich-slop -d
 
-	Performs a dichotomous filtering based on matches disparity slope. The
-	matches that have the same slope as the statistically most represented
-	one are kept.
+	Performs a dichotomous filtering based on matches disparity slope.
+	The matches that have the same slope as the statistically most 
+	represented one are kept.
 
 ## Demonstration
 
