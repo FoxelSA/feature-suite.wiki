@@ -14,15 +14,16 @@ The _feature-image-equal_ software expect the following parameters. Starting wit
 
 	--output-a -c, --output-b -d
 
-	Path of the two output images. Output image a correspond to input image a.
+	Path of the two output images. Output image a correspond to input
+	image a.
 
 Exposure alignement mode parameter : 
 
 	--mode -m
 
-	Mode of exposure alignment. If the mode is set to one, both output images will fit 
-	the highest exposure. Any other value will align both image to the lowest 
-	exposure.
+	Mode of exposure alignment. If the mode is set to one, both output
+	images will fit the highest exposure. Any other value will align
+	both image to the lowest exposure.
 
 ## Demonstration
 
