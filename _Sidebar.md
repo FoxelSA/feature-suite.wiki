@@ -9,7 +9,7 @@
 
 &nbsp; Presentation : image keypoints
 
- * [feature-key-SIFT](feature-key-SIFT)>
+ * [feature-key-SIFT](feature-key-SIFT)
  * [feature-key-SURF](feature-key-SURF)
  * [feature-key-view](feature-key-view)
 
