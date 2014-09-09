@@ -4,6 +4,7 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Current (master)**
 
+Document : [feature match ff](feature match ff_beta 0.2) <br>
 Document : [feature match sieve](feature match sieve_beta 0.2) <br>
 
 **Beta 0.1 - Released 0.1 (v0.1)**
