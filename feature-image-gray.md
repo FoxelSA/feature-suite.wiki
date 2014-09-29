@@ -28,25 +28,25 @@ If the weights are not in [0,1] with sum equal to one, capacity overflow are han
 Considering the following image taken at Geneva using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/rectilinear-1.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-gray/rectilinear-1.jpg?raw=true"height="256" width="256">
 </p>
 
 and considering the usual luminance weights for the layers combination, the following result is obtained : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-1.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-gray/gray-1.jpg?raw=true"height="256" width="256">
 </p>
 
 Considering zero as red and green weights and one for the blue layer, the result is given by : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-2.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-gray/gray-2.jpg?raw=true"height="256" width="256">
 </p>
 
 Setting to zero the weights of the red and blue channels gives the following image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-gray/gray-3.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-gray/gray-3.jpg?raw=true"height="256" width="256">
 </p>
 
 The linear combination weights can have any value. This allow to go a bit further than simple grayscale conversion when the process is well understood.
