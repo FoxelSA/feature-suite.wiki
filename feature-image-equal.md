@@ -30,22 +30,22 @@ Exposure alignement mode parameter :
 Considering the two following grayscale images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Geneva that shows different exposures : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-a.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-b.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-equal/rectilinear-a.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-equal/rectilinear-b.jpg?raw=true"height="256" width="256">
 </p>
 
 the exported images using highest exposure alignment mode are given by the following images : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-c.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-d.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-equal/rectilinear-c.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-equal/rectilinear-d.jpg?raw=true"height="256" width="256">
 </p>
 
 and becomes as follow when using lowest exposure alignment mode : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-e.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-image-equal/rectilinear-f.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-equal/rectilinear-e.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-image-equal/rectilinear-f.jpg?raw=true"height="256" width="256">
 </p>
 
 One easily observe that highest exposure alignement mode can be extremely dangerous in case of high exposure differencies between the two input images.
