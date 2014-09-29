@@ -33,36 +33,36 @@ Fundamental condition parameter :
 Considering the following couple of images taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Montpellier city center : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/rectilinear-3.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/rectilinear-4.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/rectilinear-3.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/rectilinear-4.jpg?raw=true"height="256" width="256">
 </p>
 
 and after grayscale conversion and exposure correction, a first set of keypoints are generated using SIFT algorithm on both images. SIFT parameters are set to obtain a small number of keypoints. The following images show the generated keypoints : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-1-1.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-2-1.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/key-1-1.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/key-2-1.jpg?raw=true"height="256" width="256">
 </p>
 
 Using Flann matcher algorithm, a small amount of matches is generated. Applying two successive statistical sieves on disparities length and three successive sieves on disparities direction, we obtain the small set of good matches needed for fundamental matrix estimation. The two images below show the raw and filtered matches obtain through this process : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-3.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/match-3.jpg?raw=true"height="256" width="256">
 </p>
 
 Having good matches to perform fundamental matrix estimation, a second set of keypoints is generated on both images using SIFT with parameters ensuring a large collection of keypoints. The second set of keypoints is shown for both image on the following images : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-1-2.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/key-2-2.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/key-1-2.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/key-2-2.jpg?raw=true"height="256" width="256">
 </p>
 
 Flann algorithm is then used to extract matches from the second set of keypoints. The sieve implemented in _feature-match-ff_ is then applied on this second set of matches using the filtered first set of matches for fundamental matrix estimation. The two images below show the raw matches obtained through the second set of keypoints and the result of the fundamental matrix filter : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-2.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/img/feature-match-ff/match-4.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/match-2.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-ff/match-4.jpg?raw=true"height="256" width="256">
 </p>
 
 One can see how it is possible to extract reasonable amount of good matches using this process. Missmatches will of course always remains and lead to outliers. Complementary statistical sieves can also be applied after fundamental matrix filtering to remove the remaining outliers.
