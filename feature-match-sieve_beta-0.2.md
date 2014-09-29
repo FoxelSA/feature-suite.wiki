@@ -61,22 +61,22 @@ Software switch for sieve selection :
 Considering the two rectilinear images extracted from panoramas taken with the [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Geneva : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-sieve/rectilinear-1.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-sieve/rectilinear-2.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-match-sieve/rectilinear-1.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-match-sieve/rectilinear-2.jpg?raw=true"height="256" width="256">
 </p>
 
 and assuming information on camera poses are unknown, the SIFT keypoint generator and Flann keypoint matcher ([OpenCV implementation](opencv.org)) are used to extract matches between the two images. The left image below shows the raw matches provided by the SIFT and Flann algorithms. Using four passes of statistical disparity sieve (--stat-dist) with --strenght parameter at 0.5 and a dichotomous sieve (--dich-slop), the matches are filtered. The remaining matches are drawn on the right image below : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-sieve/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-sieve/match-2.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-match-sieve/match-1.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-match-sieve/match-2.jpg?raw=true"height="256" width="256">
 </p>
 
 Repeating the same operation using SURF instead of SIFT, the left image below shows the raw matches and the right one shows the matches that passed the successive sieves : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-sieve/match-3.jpg?raw=true"height="256" width="256"> &nbsp;
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-match-sieve/match-4.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-match-sieve/match-3.jpg?raw=true"height="256" width="256"> &nbsp;
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-match-sieve/match-4.jpg?raw=true"height="256" width="256">
 </p>
 
 One has to keep in mind that matches filtering without any information on camera poses is a difficult task. Usually, to obtain satisfying results, many sieve passes are necessary. Moreover, sieve parameters are usually function of images.
