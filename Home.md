@@ -1,10 +1,10 @@
 ## Overview - feature-suite 0.1 (v0.1)
 
-The feature-suite provides tools in the context of automatic image matching. The suite is separated into small softwares that solve a specific part of the problem. It is designed so in order to perform research using each software as a brick of the overall solver.
+The _feature-suite_ provides tools in the context of automatic image matching. The suite is separated into small softwares that solve a specific part of the problem. It is designed so in order to perform research using each software as a brick of the overall solver.
 
 ## Presentation
 
-The presentation of the feature-suite is made through the small softwares it provides. Each software is presented through a dedicated page that gives an overview of the task it solve, the detail of parameters and a small demonstration of its results.
+The presentation of the _feature-suite_ is made through the small softwares it provides. Each software is presented through a dedicated page that gives an overview of the task it solve, the detail of parameters and a small demonstration of its results.
 
 Presentation : image transformation
 
@@ -36,7 +36,7 @@ Because keypoints generator and matcher are separate softwares, ASCII files are 
 
 ## Development
 
-The feature-suite current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _feature-suite_ current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
