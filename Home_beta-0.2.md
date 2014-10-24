@@ -20,8 +20,8 @@ Presentation : image keypoints
 
 Presentation : image matches
 
-* [feature-match-sieve](feature-match-sieve) <br>
-* [feature-match-ff](feature-match-ff) <br>
+* [feature-match-sieve](feature match sieve_beta 0.2) <br>
+* [feature-match-ff](feature match ff_beta 0.2) <br>
 * [feature-match-SIFT](feature-match-SIFT) <br>
 * [feature-match-SURF](feature-match-SURF) <br>
 * [feature-match-view](feature-match-view)
