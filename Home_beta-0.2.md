@@ -36,7 +36,7 @@ Because keypoints generator and matcher are separate softwares, ASCII files are 
 
 ## Development
 
-The feature-suite current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _feature-suite_ current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
@@ -54,7 +54,6 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/feature-suite.git
     $ cd feature-suite
-    $ git checkout v0.1
 
 To build the binaries using make, use the command : 
 
