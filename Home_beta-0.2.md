@@ -1,4 +1,4 @@
-## Overview - feature-suite beta 0.2 (master)
+## Overview - feature-suite 0.2 (v0.2)
 
 The _feature-suite_ provides tools in the context of automatic image matching. The suite is separated into small softwares that solve a specific part of the problem. It is designed so in order to perform research using each software as a brick of the overall solver.
 
