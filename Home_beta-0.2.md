@@ -36,17 +36,15 @@ Because keypoints generator and matcher are separate softwares, ASCII files are 
 
 ## Development
 
-The _feature-suite_ current release is 0.1 (v0.1). The master branch contains the beta 0.2 version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
+The _feature-suite_ current release is 0.2 (v0.2). The master branch contains the current beta version. Read the [development logs](Development) for more information and documentation about the current state of the master branch.
 
 ## Dependencies
 
 The _feature-suite_ comes with the following dependencies : 
 
-* __OpenCV 2.4.6__ <[opencv repository](https://github.com/Itseez/opencv/tree/2.4.6)>
+* __OpenCV 2.4.6__
 
-Documentation is build using doxygen : 
-
-* __doxygen__ <[doxygen website](http://www.stack.nl/~dimitri/doxygen/)>
+Documentation is build using doxygen.
 
 ## Compilation
 
@@ -54,10 +52,11 @@ To clone the repository, use the command :
 
     $ git clone https://github.com/FoxelSA/feature-suite.git
     $ cd feature-suite
+    $ git checkout v0.2
 
 To build the binaries using make, use the command : 
 
-    $ make clean && make all
+    $ make clean && make
 
 To install or uninstall the binaries on the local computer, use the command : 
 
