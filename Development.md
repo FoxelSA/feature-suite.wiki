@@ -4,9 +4,9 @@ This page gives access to development history. It gives the added features accor
 
 **Beta 0.2 - Release 0.2 (v0.2)**
 
-Document : [Home page of release 0.2 (v0.2)](Home_beta 0.2) <br>
-Document : [feature match ff](feature match ff_beta 0.2) <br>
-Document : [feature match sieve](feature match sieve_beta 0.2) <br>
+* [Home page of release 0.2 (v0.2)](Home_beta 0.2) <br>
+* [feature match ff](feature match ff_beta 0.2) <br>
+* [feature match sieve](feature match sieve_beta 0.2) <br>
 
 **Beta 0.1 - Release 0.1 (v0.1)**
 
