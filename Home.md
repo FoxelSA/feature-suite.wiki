@@ -16,7 +16,7 @@ The following pages are related to the keypoints extraction softwares implemente
 * [feature-key-SURF](feature-key-SURF) <br>
 * [feature-key-view](feature-key-view)
 
-The following pages document the software of the suite that are related to features matching : 
+The following pages document the softwares of the suite that are related to features matching : 
 
 * [feature-match-sieve](feature-match-sieve) <br>
 * [feature-match-ff](feature-match-ff) <br>
