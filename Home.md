@@ -24,7 +24,7 @@ The following pages document the softwares of the suite that are related to feat
 * [feature-match-SURF](feature-match-SURF) <br>
 * [feature-match-view](feature-match-view)
 
-The following page gives access to the documentation of the standard output file manipulation tool : 
+The following page gives access to the documentation of the standard output files manipulation tool : 
 
 * [feature-file-concat](feature-file-concat)
 
