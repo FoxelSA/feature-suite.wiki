@@ -1,4 +1,4 @@
-## Overview - feature-suite 0.1 (v0.1)
+## Overview - feature-suite
 
 The _feature-suite_ provides tools in the context of automatic image matching. The suite is separated into small softwares that solve a specific part of the problem. It is designed so in order to perform research using each software as a brick of the overall solver.
 
@@ -40,11 +40,11 @@ The _feature-suite_ current release is 0.1 (v0.1). The master branch contains th
 
 ## Dependencies
 
-The _feature-suite_ comes with the following dependencies : 
+The _feature-suite_ comes with the following external dependencies : 
 
-* __OpenCV 2.4.6__
+* __OpenCV 2.4.6__ <[OpenCV repository](https://github.com/Itseez/opencv/tree/2.4.6)>
 
-Documentation is build using doxygen.
+Documentation is built using doxygen.
 
 ## Compilation
 
