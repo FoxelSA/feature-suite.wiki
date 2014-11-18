@@ -1,7 +1,7 @@
 <br>
 &nbsp; [Home](home)
 
-&nbsp; Section : image transform
+&nbsp; Section : image transformation
 
  * [feature-image-equal](feature-image-equal)
  * [feature-image-expose](feature-image-expose)
