@@ -6,23 +6,23 @@ The _feature-suite_ provides tools in the context of automatic image matching. T
 
 The presentation of the _feature-suite_ is made through the small softwares it provides. Each software is presented through a dedicated page that gives an overview of the task it solve, the details of parameters and a small demonstration of its results. The following pages give access to documentation on image transformation features : 
 
-* [feature-image-equal](feature-image-equal) <br>
-* [feature-image-expose](feature-image-expose) <br>
-* [feature-image-gray](feature-image-gray)
+* [feature-image-equal](feature-image-equal_beta 0.2) <br>
+* [feature-image-expose](feature-image-expose_beta 0.2) <br>
+* [feature-image-gray](feature-image-gray_beta 0.2)
 
 The following pages are related to the keypoints extraction softwares implemented in the suite : 
 
-* [feature-key-SIFT](feature-key-SIFT) <br>
-* [feature-key-SURF](feature-key-SURF) <br>
-* [feature-key-view](feature-key-view)
+* [feature-key-SIFT](feature-key-SIFT_beta 0.2) <br>
+* [feature-key-SURF](feature-key-SURF_beta 0.2) <br>
+* [feature-key-view](feature-key-view_beta 0.2)
 
 The following pages document the softwares of the suite that are related to features matching : 
 
 * [feature-match-sieve](feature-match-sieve_beta 0.2) <br>
 * [feature-match-ff](feature-match-ff_beta 0.2) <br>
-* [feature-match-SIFT](feature-match-SIFT) <br>
-* [feature-match-SURF](feature-match-SURF) <br>
-* [feature-match-view](feature-match-view)
+* [feature-match-SIFT](feature-match-SIFT_beta 0.2) <br>
+* [feature-match-SURF](feature-match-SURF_beta 0.2) <br>
+* [feature-match-view](feature-match-view_beta 0.2)
 
 The following page gives access to the documentation of the standard output files manipulation tool : 
 
@@ -56,17 +56,23 @@ To clone the repository, use the command :
     $ cd feature-suite
     $ git checkout v0.2
 
-To build the binaries using make, use the command : 
+To build sub-modules and binaries with make, use the command : 
 
-    $ make clean && make
+    $ make clean-all && make [OPENMP=false]
 
-To install or uninstall the binaries on the local computer, use the command : 
+To rebuild the binaries without rebuilding sub-modules : 
 
-    # make install
-    # make uninstall
+    $ make clean && make build [OPENMP=false]
+
+To rebuild sub-modules only, use the command : 
+
+    $ make clean-modules && make modules [OPENMP=false]
 
 To generate the documentation, use the command : 
 
-    $ make documentation
+    $ make clean-documentation && make documentation
 
-When documentation is generated, the previous one is preliminary removed.
+To install or uninstall the binaries on the local computer, use the commands : 
+
+    # make install
+    # make uninstall
