@@ -39,19 +39,19 @@ Prefiltering parameters :
 Taking the following image extracted from a panorama taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) in Geneva : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-key-SURF/rectilinear-1.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-key-SURF/rectilinear-1.jpg?raw=true"height="256" width="256">
 </p>
 
 and after grayscale conversion, the image is send to the software. The generated keypoints list is overimposed on the grayscale image : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-key-SURF/keypoint-1.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-key-SURF/keypoint-1.jpg?raw=true"height="256" width="256">
 </p>
 
 Changing the value of the hessian parameter, the number of generated keypoints can be augmented or reduced : 
 
 <p align="center">
-<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_1/feature-key-SURF/keypoint-2.jpg?raw=true"height="256" width="256">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-key-SURF/keypoint-2.jpg?raw=true"height="256" width="256">
 </p>
 
 The two last images are generated using the [feature-key-view](feature-key-view) software.
