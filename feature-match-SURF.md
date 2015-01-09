@@ -6,7 +6,7 @@ Grayscale images are expected by the software. If color images are given as inpu
 
 ## Usage
 
-The _feature-match-SURF_ software expects the following stream parameters : 
+The _feature-match-SURF_ software expects the following stream arguments and parameters : 
 
 	--input-a -i, --input-b -j
 
