@@ -6,7 +6,7 @@ This software is designed to be used when information on camera poses are comple
 
 ## Usage
 
-The _feature-match-ff_ software expect the following parameters. Starting with the stream parameters : 
+The _feature-match-ff_ software expects the following parameters. Starting with the stream parameters : 
 
 	--strict -s
 
