@@ -6,7 +6,7 @@ Grayscale images are expected by the software. If color images are given as inpu
 
 ## Usage
 
-The _feature-key-view_ software expect the following parameters : 
+The _feature-key-view_ software expects the following parameters : 
 
 	--input -i
 
