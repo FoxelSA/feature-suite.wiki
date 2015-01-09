@@ -4,7 +4,7 @@ The _feature-file-concat_ software is a simple tool that concatenates the two gi
 
 ## Usage
 
-The _feature-file-concat_ software expects the following stream parameters : 
+The _feature-file-concat_ software expects the following stream arguments and parameters : 
 
 	--input-a -a, --input-b -b
 
