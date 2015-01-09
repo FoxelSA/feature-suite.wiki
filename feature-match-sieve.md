@@ -6,7 +6,7 @@ The proposed sieves are fully based on the matches list, without any other exter
 
 ## Usage
 
-The _feature-match-sieve_ software expect the following parameters. Starting with the stream parameters : 
+The _feature-match-sieve_ software expects the following parameters. Starting with the stream parameters : 
 
 	--input -i
 
