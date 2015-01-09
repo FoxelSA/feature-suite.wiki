@@ -6,7 +6,7 @@ Grayscale images are expected by the software. If color images are given as inpu
 
 ## Usage
 
-The _feature-key-SIFT_ software expect the following parameters. Starting with the stream parameters : 
+The _feature-key-SIFT_ software expects the following parameters. Starting with the stream parameters : 
 
 	--input -i
 
