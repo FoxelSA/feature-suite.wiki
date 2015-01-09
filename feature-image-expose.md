@@ -4,7 +4,7 @@ The _feature-image-expose_ software is dedicated to image exposure correction. T
 
 ## Usage
 
-The _feature-image-expose_ software expects the following parameters. Starting with the stream parameters : 
+The _feature-image-expose_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
 	--input -i
 
