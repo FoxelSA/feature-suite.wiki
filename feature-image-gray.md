@@ -4,7 +4,7 @@ The _feature-image-gray_ is devoted to RGB image grayscale conversion. The greys
 
 ## Usage
 
-The _feature-image-gray_ software expects the following parameters. Starting with the stream parameters : 
+The _feature-image-gray_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
 	--input -i
 
@@ -14,7 +14,7 @@ The _feature-image-gray_ software expects the following parameters. Starting wit
 
 	Path of the output grayscale image.
 
-Linear combination parameters : 
+Linear combination arguments and parameters : 
 
 	--red -r, --green -g, --blue -b
 
