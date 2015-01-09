@@ -6,7 +6,7 @@ Grayscale images are expected by the software. If color images are given as inpu
 
 ## Usage
 
-The _feature-match-SIFT_ software expect the following stream parameters : 
+The _feature-match-SIFT_ software expects the following stream parameters : 
 
 	--input-a -i, --input-b -j
 
