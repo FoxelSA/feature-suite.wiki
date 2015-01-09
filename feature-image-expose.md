@@ -14,7 +14,7 @@ The _feature-image-expose_ software expects the following arguments and paramete
 
 	Path of the output image.
 
-Exposure correction parameters : 
+Exposure correction arguments and parameters : 
 
 	--mean -m
 
