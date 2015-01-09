@@ -6,7 +6,7 @@ The proposed sieves are fully based on the matches list, without any other exter
 
 ## Usage
 
-The _feature-match-sieve_ software expects the following parameters. Starting with the stream parameters : 
+The _feature-match-sieve_ software expects the following arguments and parameters. Starting with the stream arguments and parameters : 
 
 	--input -i
 
@@ -16,7 +16,7 @@ The _feature-match-sieve_ software expects the following parameters. Starting wi
 
 	Path of the output matches file.
 
-Sieve parameters : 
+Sieve arguments and parameters : 
 
 	--strenght -s, --minimum -m, --maximum -a
 
