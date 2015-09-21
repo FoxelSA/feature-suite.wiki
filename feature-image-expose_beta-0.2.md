@@ -62,7 +62,13 @@ Considering the following rectilinear image extracted from a panorama taken usin
 </p>
 
 <p align="justify">
-exposure correction using respectively 192 and 96 as mean and standard deviation gives the following results : 
+and asking the histogram statistical quantities leads the the following output : 
+</p>
+
+    172.829 70.3792
+
+<p align="justify">
+Asking for an exposure correction using respectively 192 and 96 as mean and standard deviation gives the following results : 
 </p>
 
 <p align="center">
