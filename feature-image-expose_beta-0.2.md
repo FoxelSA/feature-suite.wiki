@@ -1,63 +1,103 @@
 ## Overview
 
-The _feature-image-expose_ software is dedicated to image exposure correction. The exposure correction is performed through statistical quantities of pixel components. The process simply fit the statistical quantities of the chromatic values according to parameters.
+<p align="justify">
+The <i>feature-image-expose</i> software is dedicated to image exposure correction. The exposure correction is performed through statistical quantities of the image histogram. The process simply fit the statistical quantities of the chromatic values according to the provided parameters.
+</p>
+
+<p align="justify">
+In addition, this software allows also to display the histogram statistical quantities on the standard output for analysis purpose.
+</p>
 
 ## Usage
 
-The _feature-image-expose_ software expect the following parameters. Starting with the stream parameters : 
+<p align="justify">
+The <i>feature-image-expose</i> software expect the following parameters. Starting with the execution switches : 
+</p>
 
-	--input -i
+    --set -e
 
-	Path of the input image.
+    If this execution switch is provided, the software performs the
+    histogram correction and write the result on the specified
+    output image file.
 
-	--output -o
+    --get -g
 
-	Path of the output image.
+    If this switch is provided, the software analysis the image
+    histogram value and display them on the standard output. The
+    image is then left unchanged.
 
-Exposure correction parameters : 
+<p align="justify">
+The stream arguments and parameters : 
+</p>
 
-	--mean -m
+    --input -i
 
-	Mean of the chromatic values of the desired output image.
+    Path of the input image.
 
-	--stdd -s
+    --output -o
 
-	Standard deviation of the chromatic values of the desired output
-	image.
+    Path of the output image if the '--set' is provided.
+
+<p align="justify">
+Exposure correction arguments and parameters are : 
+</p>
+
+    --mean -m
+
+    Mean of the chromatic values of the desired output image.
+
+    --stdd -s
+
+    Standard deviation of the chromatic values of the desired output
+    image.
 
 ## Demonstration
 
-Considering the following rectilinear image extracted from a panorama taken using an [Eyesis4Pi](http://www3.elphel.com/eyesis-4pi) camera in Geneva : 
+<p align="justify">
+Considering the following rectilinear image extracted from a panorama taken using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera in Geneva : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-image-expose/rectilinear-1.jpg?raw=true"height="256" width="256">
 </p>
 
+<p align="justify">
 exposure correction using respectively 192 and 96 as mean and standard deviation gives the following results : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-image-expose/exposure-1.jpg?raw=true"height="256" width="256">
 </p>
 
+<p align="justify">
 Using 128 and 64 for respectively mean and standard deviation gives the following results : 
+</p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-image-expose/exposure-2.jpg?raw=true"height="256" width="256">
 </p>
 
+<p align="justify">
 One understand easily that exposure correction can lead to strong image deterioration. Both mean and standard deviation used should not differ to much from the original image statistical quantities.
+</p>
 
 ## Compilation
 
+<p align="justify">
 The software binary can be build using its specific makefile by simply typing in its base directory :
+</p>
 
     $ make clean && make build [OPENMP=false]
 
-The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+<p align="justify">
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
+</p>
 
     $ make clean-documentation && make documentation
 
+<p align="justify">
 To install or uninstall the binaries on the local computer, use the commands :
+</p>
 
     # make install
     # make uninstall
