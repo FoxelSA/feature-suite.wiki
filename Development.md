@@ -8,7 +8,7 @@ This page gives access to development history. It gives the added features docum
 
 * [Home page of release 0.2 (v0.2)](Home_beta 0.2)
 * [feature-image-equal](feature-image-equal_beta 0.2)
-* [feature-image-expose](feature-image-expose_beta 0.2)
+* [feature-image-expose](feature-image-expose_v0.2)
 * [feature-image-gray](feature-image-gray_beta 0.2)
 * [feature-key-SIFT](feature-key-SIFT_beta 0.2)
 * [feature-key-SURF](feature-key-SURF_beta 0.2)
