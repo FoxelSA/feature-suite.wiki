@@ -7,7 +7,7 @@ The _feature-suite_ provides tools in the context of automatic image matching. T
 The presentation of the _feature-suite_ is made through the small softwares it provides. Each software is presented through a dedicated page that gives an overview of the task it solve, the details of parameters and a small demonstration of its results. The following pages give access to documentation on image transformation features : 
 
 * [feature-image-equal](feature-image-equal_beta 0.2) <br>
-* [feature-image-expose](feature-image-expose_beta 0.2) <br>
+* [feature-image-expose](feature-image-expose_v0.2) <br>
 * [feature-image-gray](feature-image-gray_beta 0.2)
 
 The following pages are related to the keypoints extraction softwares implemented in the suite : 
