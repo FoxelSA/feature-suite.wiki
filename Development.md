@@ -18,6 +18,8 @@ This page gives access to development history. It gives the added features docum
 * [feature-match-SIFT](feature-match-SIFT_v0.2)
 * [feature-match-SURF](feature-match-SURF_v0.2)
 * [feature-match-view](feature-match-view_v0.2)
+* [feature-file-concat](feature-file-concat_v0.2)
+* [Feature file standard](Feature file standard_v0.2)
 
 **Release 0.1 (v0.1)**
 
