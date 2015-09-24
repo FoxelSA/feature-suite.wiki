@@ -20,7 +20,7 @@ The <i>feature-match-SURF</i> software expect the following stream parameters :
 
     --keyfile-a -k, --keyfile-b -l
 
-    Paths of the input keypoint files.
+    Paths of the input keypoints files.
 
     --output -o
 
@@ -29,7 +29,7 @@ The <i>feature-match-SURF</i> software expect the following stream parameters :
 ## Demonstration
 
 <p align="justify">
-Demonstration of typical results and mandatory filtering process of keypoint matcher can be found on the <a href="https://github.com/FoxelSA/feature-suite/wiki/feature%20match%20sieve_v0.2">feature-match-sieve</a> page.
+Demonstration of typical results and mandatory filtering process of keypoints matcher can be found on the <a href="https://github.com/FoxelSA/feature-suite/wiki/feature%20match%20sieve_v0.2">feature-match-sieve</a> page.
 </p>
 
 ## Compilation
@@ -41,7 +41,7 @@ The software binary can be build using its specific makefile by simply typing in
     $ make clean && make build [OPENMP=false]
 
 <p align="justify">
-The binary is placed in the local bin directory and is not copied in the csps-suite main bin directory. To generate the documentation, use the command : 
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
     $ make clean-documentation && make documentation
