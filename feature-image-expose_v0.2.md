@@ -65,7 +65,8 @@ Considering the following rectilinear image extracted from a panorama taken usin
 and asking the histogram statistical quantities leads the the following output : 
 </p>
 
-    172.829 70.3792
+    172.829
+    70.3792
 
 <p align="justify">
 Asking for an exposure correction using respectively 192 and 96 as mean and standard deviation gives the following results : 
@@ -76,11 +77,31 @@ Asking for an exposure correction using respectively 192 and 96 as mean and stan
 </p>
 
 <p align="justify">
-Using 128 and 64 for respectively mean and standard deviation gives the following results : 
+Using 128 and 70 for respectively mean and standard deviation gives the following results : 
 </p>
 
 <p align="center">
 <img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-image-expose/exposure-2.jpg?raw=true"height="256" width="256">
+</p>
+
+<p align="justify">
+Setting the standard deviation to 256 without modifying the mean value leads to the following result : 
+</p>
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-image-expose/exposure-3.jpg?raw=true"height="256" width="256">
+</p>
+
+<p align="justify">
+Changing the histogram mean value to 128 without touching the standard deviation has the following results : 
+</p>
+
+<p align="center">
+<img src="https://github.com/FoxelSA/feature-suite/blob/master/doc/image/release-v0_2/feature-image-expose/exposure-4.jpg?raw=true"height="256" width="256">
+</p>
+
+<p align="justify">
+Modifying only the mean value has constituencies on the color balance because some value are shifted out of the component range, leading to range clamping.
 </p>
 
 <p align="justify">
