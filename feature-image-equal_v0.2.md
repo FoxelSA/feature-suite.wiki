@@ -24,7 +24,7 @@ The <i>feature-image-equal</i> software expect the following parameters. Startin
     input image a.
 
 <p align="justify">
-Exposure alignement mode parameter : 
+Exposure alignment mode parameter : 
 </p>
 
     --mode -m
