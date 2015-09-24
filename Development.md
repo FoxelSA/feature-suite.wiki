@@ -19,7 +19,7 @@ This page gives access to development history. It gives the added features docum
 * [feature-match-SURF](feature-match-SURF_beta 0.2)
 * [feature-match-view](feature-match-view_beta 0.2)
 
-**Beta 0.1 - Release 0.1 (v0.1)**
+**Release 0.1 (v0.1)**
 
 * [Home page of release 0.1 (v0.1)](Home)
 * [feature-image-equal](feature-image-equal)
