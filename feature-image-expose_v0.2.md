@@ -69,7 +69,7 @@ and asking the histogram statistical quantities leads the the following output :
     70.3792
 
 <p align="justify">
-Asking for an exposure correction using respectively 192 and 96 as mean and standard deviation gives the following results : 
+Asking for an exposure correction using respectively 192 and 96 as mean and standard deviation produce the following image result : 
 </p>
 
 <p align="center">
