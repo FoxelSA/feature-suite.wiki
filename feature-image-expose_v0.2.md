@@ -1,7 +1,7 @@
 ## Overview
 
 <p align="justify">
-The <i>feature-image-expose</i> software is dedicated to image exposure correction. The exposure correction is performed through statistical quantities of the image histogram. The process simply fit the statistical quantities of the chromatic values according to the provided parameters.
+The <i>feature-image-expose</i> software is used for image exposure correction. The exposure correction is performed through statistical quantities modification of the image histogram. The process simply fit the statistical quantities of the chromatic values according on the provided parameters.
 </p>
 
 <p align="justify">
@@ -27,7 +27,7 @@ The <i>feature-image-expose</i> software expect the following parameters. Starti
     image is then left unchanged.
 
 <p align="justify">
-The stream arguments and parameters : 
+The stream arguments and parameters are : 
 </p>
 
     --input -i
