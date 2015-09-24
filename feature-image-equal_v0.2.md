@@ -5,7 +5,7 @@ The <i>feature-image-equal</i> takes two images as input. According to parameter
 </p>
 
 <p align="justify">
-Grayscale images are expected by the software. If color images are given as input, the <a href="opencv.org">OpenCV</a> image reader convert it automatically into grayscale images.
+Grayscale images are expected by the software. If color images are given as input, the <a href="www.opencv.org">OpenCV</a> image reader convert it automatically into grayscale images.
 </p>
 
 ## Usage
