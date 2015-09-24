@@ -14,7 +14,7 @@ The <i>feature-image-gray</i> software expect the following parameters. Starting
 
     Path of the input RGB image.
 
-   --output -o
+    --output -o
 
     Path of the output grayscale image.
 
