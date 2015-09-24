@@ -10,22 +10,22 @@ The <i>feature-image-gray</i> is devoted to RGB image grayscale conversion. The 
 The <i>feature-image-gray</i> software expect the following parameters. Starting with the stream parameters : 
 </p>
 
-	--input -i
+    --input -i
 
-	Path of the input RGB image.
+    Path of the input RGB image.
 
-	--output -o
+   --output -o
 
-	Path of the output grayscale image.
+    Path of the output grayscale image.
 
 <p align="justify">
 Linear combination parameters : 
 </p>
 
-	--red -r, --green -g, --blue -b
+    --red -r, --green -g, --blue -b
 
-	Weights of the chromatic layer. The sum of the three values
-	should be one.
+    Weights of the chromatic layer. The sum of the three values
+    should be one.
 
 <p align="justify">
 If the weights are not in [0,1] with sum equal to one, capacity overflow are handled by <a href="http://www.opencv.org">OpenCV</a>.
