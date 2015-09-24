@@ -1,29 +1,37 @@
 ## Overview
 
-The _feature-file-concat_ software is a simple tool that concatenates the two given input files. The input files can be keypoints file or matches file but have to be the same type. This tool is typically used to combine different keypoints and matches alogrithms results.
+<p align="justify">
+The <i>feature-file-concat</i> software is a simple tool that concatenates the two given input files. The input files can be keypoints file or matches file but have to be the same type. This tool is typically used to combine different keypoints and matches algorithms results.
+</p>
 
 ## Usage
 
-The _feature-file-concat_ software expects the following stream arguments and parameters : 
+<p align="justify">
+The <i>feature-file-concat</i> software expects the following stream arguments and parameters : 
+</p>
 
-	--input-a -a, --input-b -b
+    --input-a -a, --input-b -b
 
-	Paths of the two files to concatenate.
+    Paths of the two files to concatenate.
 
-	--output -o
+    --output -o
 
-	Path of the output file.
+    Path of the output file.
 
 ## Demonstration
 
+<p align="justify">
 Considering the following content of the first keypoints file : 
+</p>
 
 	3
 	172.646 2.71111 1.92201 40.4318 0.0137208 4915711
 	70.7391 5.29715 2.01567 335.587 0.0136282 8323583
 	70.7391 5.29715 2.01567 280.746 0.0136282 8323583
 
+<p align="justify">
 and the following content of the second keypoints file : 
+</p>
 
 	9
 	120.728 6.59877 1.95241 269.546 0.0204936 6029823
@@ -36,7 +44,9 @@ and the following content of the second keypoints file :
 	32.4173 48.4595 1.90109 280.814 0.0212032 4129279
 	252.464 51.9644 2.25392 345.838 0.0645392 16450047
 
-the _feature-file-concat_ software produce the following keypoints file : 
+<p align="justify">
+the <i>feature-file-concat</i> software produce the following keypoints file : 
+</p>
 
 	12
 	172.646 2.71111 1.92201 40.4318 0.0137208 4915711
@@ -52,16 +62,24 @@ the _feature-file-concat_ software produce the following keypoints file :
 	32.4173 48.4595 1.90109 280.814 0.0212032 4129279
 	252.464 51.9644 2.25392 345.838 0.0645392 16450047
 
+<p align="justify">
 The software imposes no limit on keypoints and matches content size.
+</p>
 
 ## Compilation
 
+<p align="justify">
 The software binary can be build using its specific makefile by simply typing in its base directory :
+</p>
 
 	$ make clean && make
 
-The binary is placed in the local bin directory and is not copied in the feature-suite main bin directory. To generate the documentation, use the command : 
+<p align="justify">
+The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
+</p>
 
 	$ make documentation
 
+<p align="justify">
 When documentation is generated, the previous one is preliminary removed.
+</p>
