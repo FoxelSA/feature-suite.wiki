@@ -54,6 +54,10 @@ Exposure correction arguments and parameters are :
 ## Demonstration
 
 <p align="justify">
+
+</p>
+
+<p align="justify">
 Considering the following rectilinear image extracted from a panorama taken using an <a href="http://www3.elphel.com/eyesis-4pi">Eyesis4Pi</a> camera in Geneva : 
 </p>
 
