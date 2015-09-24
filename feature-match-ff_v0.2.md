@@ -14,27 +14,27 @@ This software is designed to be used when information on camera poses are comple
 The <i>feature-match-ff</i> software expect the following parameters. Starting with the stream parameters : 
 </p>
 
-	--strict -s
+    --strict -s
 
-	Path to the matches file containing matches that are assumed
-	to be good.
+    Path to the matches file containing matches that are assumed to
+    be good.
 
-	--input -i
+    --input -i
 
-	Path to the matches file containing matches on which filtering
-	is applied.
+    Path to the matches file containing matches on which filtering
+    is applied.
 
-	--output -o
+    --output -o
 
-	Path to the output filtered matches file.
+    Path to the output filtered matches file.
 
 <p align="justify">
 Fundamental condition parameter :
 </p> 
 
-	--tolerance -t
+    --tolerance -t
 
-	Maximum distance, in pixels, to the epipolar line.
+    Maximum distance, in pixels, to the epipolar line.
 
 ## Demonstration
 
