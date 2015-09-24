@@ -14,24 +14,24 @@ Grayscale images are expected by the software. If color images are given as inpu
 The <i>feature-image-equal</i> software expect the following parameters. Starting with the stream parameters : 
 </p>
 
-	--input-a -a, --input-b -b
+    --input-a -a, --input-b -b
 
-	Path of the two input images.
+    Path of the two input images.
 
-	--output-a -c, --output-b -d
+    --output-a -c, --output-b -d
 
-	Path of the two output images. Output image a correspond to input
-	image a.
+    Path of the two output images. Output image a correspond to
+    input image a.
 
 <p align="justify">
 Exposure alignement mode parameter : 
 </p>
 
-	--mode -m
+    --mode -m
 
-	Mode of exposure alignment. If the mode is set to one, both output
-	images will fit the highest exposure. Any other value will align
-	both image to the lowest exposure.
+    Mode of exposure alignment. If the mode is set to one, both
+    output images will fit the highest exposure. Any other value
+    will align both image to the lowest exposure.
 
 ## Demonstration
 
