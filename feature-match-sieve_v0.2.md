@@ -14,57 +14,58 @@ The proposed sieves are fully based on the matches list, without any other exter
 The <i>feature-match-sieve</i> software expect the following parameters. Starting with the stream parameters : 
 </p>
 
-	--input -i
+    --input -i
 
-	Path of the input matches file.
+    Path of the input matches file.
 
-	--output -o
+    --output -o
 
-	Path of the output matches file.
+    Path of the output matches file.
 
 <p align="justify">
 Sieve parameters : 
 </p>
 
-	--strength -s, --minimum -m, --maximum -a
+    --strength -s, --minimum -m, --maximum -a
 
-	Sieve parameters. See below for their usage.
+    Sieve parameters. See below for their usage.
 
 <p align="justify">
 Software switch for sieve selection : 
 </p>
 
-	--stat-dist -r
+    --stat-dist -r
 
-	Performs statistical filtering based on matches disparity value.
-	Matches that have a disparity bigger the the standard deviation
-	times --strenght are removed.
+    Performs statistical filtering based on matches disparity value.
+    Matches that have a disparity bigger the the standard deviation
+    times --strenght are removed.
 
-	--thre-dist -t
+    --thre-dist -t
 
-	Performs a threshold filtering based on matches disparity value. 
-	Matches that have a disparity outside of the range defined by 
-	--minimum and --maximum are removed.
+    Performs a threshold filtering based on matches disparity value. 
+    Matches that have a disparity outside of the range defined by 
+    --minimum and --maximum are removed.
 
-	--stat-disp -d
+    --stat-disp -d
 
-	Performs a statistical filtering based on both x and y components
-	of the matches disparity. Matches that have one or both components
-	bigger than their own standard deviation times --strength parameter
-	are removed.
+    Performs a statistical filtering based on both x and y 
+    components of the matches disparity. Matches that have one or
+    both components bigger than their own standard deviation times
+    --strength parameter are removed.
 
-	--stat-flow -f
+    --stat-flow -f
 
-	Performs the same statistical filtering than --stat-disp, but
-	considering normalised disparity values. The normalisation is simply
-	achieved by dividing each component by the norm and --strenght 
-	parameter is used the same way as for --stat-disp sieve.
+    Performs the same statistical filtering than --stat-disp, but
+    considering normalised disparity values. The normalisation is
+    simply achieved by dividing each component by the norm and
+    --strenght parameter is used the same way as for --stat-disp
+    sieve.
 
-	--dich-slop -l
+    --dich-slop -l
 
-	Performs a dichotomous filtering based on matches disparity slope.
-	The matches that have the same slope as the statistically most 
-	represented one are kept.
+    Performs a dichotomous filtering based on matches disparity
+    slope. The matches that have the same slope as the statistically
+    most represented one are kept.
 
 ## Demonstration
 
