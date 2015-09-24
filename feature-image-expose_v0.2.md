@@ -57,7 +57,7 @@ Exposure correction arguments and parameters are :
 Considering m<sub>img</sub> as the input image histogram mean and s<sub>img</sub> as the histogram standard deviation, the exposure correction proceed to the following correction : 
 </p>
 
-&nbps;&nbps;&nbps;&nbps;&nbps;&nbps;&nbps;&nbps;H' = ( ( H - m<sub>img</sub> ) s<sub>img</sub><sup>-1</sup> ) s<sub>cor</sub> + m<sub>cor</sub>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;H' = ( ( H - m<sub>img</sub> ) s<sub>img</sub><sup>-1</sup> ) s<sub>cor</sub> + m<sub>cor</sub>
 
 <p align="justify">
 where m<sub>cor</sub> and s<sub>cor</sub> are the provided mean and standard deviation, respectively, H being the image histogram. In other word, the correction transform the histogram in order to align its mean and standard deviation to the provided values.
