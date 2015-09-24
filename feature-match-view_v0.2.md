@@ -14,17 +14,17 @@ Grayscale images are expected by the software. If color images are given as inpu
 The <i>feature-match-view</i> software expect the following parameters : 
 </p>
 
-	--input-a -i, --input-b -j
+    --input-a -i, --input-b -j
 
-	Paths of the two input images.
+    Paths of the two input images.
 
-	--output -o
+    --output -o
 
-	Path of the output image.
+    Path of the output image.
 
-	--matchfile -m
+    --matchfile -m
 
-	Path of the matches file.
+    Path of the matches file.
 
 ## Demonstration
 
