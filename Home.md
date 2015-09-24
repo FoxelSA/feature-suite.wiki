@@ -6,31 +6,31 @@ The _feature-suite_ provides tools in the context of automatic image matching. T
 
 The presentation of the _feature-suite_ is made through the small softwares it provides. Each software is presented through a dedicated page that gives an overview of the task it solve, the details of parameters and a small demonstration of its results. The following pages give access to documentation on image transformation features : 
 
-* [feature-image-equal](feature-image-equal) <br>
-* [feature-image-expose](feature-image-expose) <br>
-* [feature-image-gray](feature-image-gray)
+* [feature-image-equal](feature-image-equal_v0.1) <br>
+* [feature-image-expose](feature-image-expose_v0.1) <br>
+* [feature-image-gray](feature-image-gray_v0.1)
 
 The following pages are related to the keypoints extraction softwares implemented in the suite : 
 
-* [feature-key-SIFT](feature-key-SIFT) <br>
-* [feature-key-SURF](feature-key-SURF) <br>
-* [feature-key-view](feature-key-view)
+* [feature-key-SIFT](feature-key-SIFT_v0.1) <br>
+* [feature-key-SURF](feature-key-SURF_v0.1) <br>
+* [feature-key-view](feature-key-view_v0.1)
 
 The following pages document the softwares of the suite that are related to features matching : 
 
-* [feature-match-sieve](feature-match-sieve) <br>
-* [feature-match-ff](feature-match-ff) <br>
-* [feature-match-SIFT](feature-match-SIFT) <br>
-* [feature-match-SURF](feature-match-SURF) <br>
-* [feature-match-view](feature-match-view)
+* [feature-match-sieve](feature-match-sieve_v0.1) <br>
+* [feature-match-ff](feature-match-ff_v0.1) <br>
+* [feature-match-SIFT](feature-match-SIFT_v0.1) <br>
+* [feature-match-SURF](feature-match-SURF_v0.1) <br>
+* [feature-match-view](feature-match-view_v0.1)
 
 The following page gives access to the documentation of the standard output files manipulation tool : 
 
-* [feature-file-concat](feature-file-concat)
+* [feature-file-concat](feature-file-concat_v0.1)
 
 Because keypoints generator and matcher are separate softwares, ASCII files are use for communication between them. The following page gives the file format standards : 
 
-* [Feature file standard](Feature file standard)
+* [Feature file standard](Feature file standard_v0.1)
 
 ## Development
 
