@@ -72,14 +72,17 @@ The software imposes no limit on keypoints and matches content size.
 The software binary can be build using its specific makefile by simply typing in its base directory :
 </p>
 
-	$ make clean && make
+    $ make clean && make build [OPENMP=false]
 
 <p align="justify">
 The binary is placed in the local bin directory and is not copied in the main bin directory. To generate the documentation, use the command : 
 </p>
 
-	$ make documentation
+    $ make clean-documentation && make documentation
 
 <p align="justify">
-When documentation is generated, the previous one is preliminary removed.
+To install or uninstall the binaries on the local computer, use the commands :
 </p>
+
+    # make install
+    # make uninstall
