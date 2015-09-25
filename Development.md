@@ -4,9 +4,9 @@
 This page gives access to development history. It gives the added features documentation according to the beta version that implemented them. It also provides the preliminary documentation of non-released features.
 </p>
 
-**Beta 0.2**
+**Release 0.2**
 
-* [Home page of release 0.2 (v0.2)](Home_v0.2)
+* [Home page of release 0.2 (v0.2)](Home)
 * [feature-image-equal](feature-image-equal_v0.2)
 * [feature-image-expose](feature-image-expose_v0.2)
 * [feature-image-gray](feature-image-gray_v0.2)
