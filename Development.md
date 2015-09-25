@@ -23,7 +23,7 @@ This page gives access to development history. It gives the added features docum
 
 **Release 0.1 (v0.1)**
 
-* [Home page of release 0.1 (v0.1)](Home)
+* [Home page of release 0.1 (v0.1)](Home_v0.1)
 * [feature-image-equal](feature-image-equal_v0.1)
 * [feature-image-expose](feature-image-expose_v0.1)
 * [feature-image-gray](feature-image-gray_v0.1)
